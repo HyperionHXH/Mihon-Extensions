@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1909,
+    "androidPackages": 1911,
     "ported": 18,
-    "manualPortRequired": 1891,
+    "manualPortRequired": 1893,
     "trackedRules": 22
   },
   "extensions": [
@@ -8469,6 +8469,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.pt.gibiverso",
+      "name": "Gibiverso",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.pt.hanmokkuscan",
       "name": "Hanmokku Scan",
       "status": "manual_port_required",
@@ -11363,6 +11369,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.zh.qimanwu",
       "name": "Qimanwu",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.rehanman",
+      "name": "Rehanman",
       "status": "manual_port_required",
       "ruleIds": []
     },

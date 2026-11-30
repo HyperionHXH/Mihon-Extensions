@@ -1,12 +1,12 @@
 {
-  "fetched": 1741,
-  "included": 1909,
+  "fetched": 1743,
+  "included": 1911,
   "repositories": [
     {
       "name": "Keiyoushi",
       "indexUrl": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.json",
-      "fetched": 1721,
-      "included": 1720
+      "fetched": 1723,
+      "included": 1722
     },
     {
       "name": "Fucked by FAKKU",
