@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1911,
+    "androidPackages": 1914,
     "ported": 18,
-    "manualPortRequired": 1893,
+    "manualPortRequired": 1896,
     "trackedRules": 22
   },
   "extensions": [
@@ -2129,6 +2129,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.dashtoon",
       "name": "Dashtoon",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.dcuniverseinfinite",
+      "name": "DC Universe Infinite",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -4631,6 +4637,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.thunderscans",
       "name": "Thunder Scans",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.tidalscans",
+      "name": "Tidal Scans",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -10511,6 +10523,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.vi.khomanhwa",
       "name": "KhoManhwa",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.vi.khotruyen",
+      "name": "KhoTruyen",
       "status": "manual_port_required",
       "ruleIds": []
     },
