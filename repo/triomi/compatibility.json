@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1914,
+    "androidPackages": 1915,
     "ported": 18,
-    "manualPortRequired": 1896,
+    "manualPortRequired": 1897,
     "trackedRules": 22
   },
   "extensions": [
@@ -4725,6 +4725,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.en.topmanga",
+      "name": "TopManga",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.en.topmanhua",
       "name": "Top Manhua",
       "status": "manual_port_required",
@@ -6724,7 +6730,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.id.mangakuri",
-      "name": "Mushinook",
+      "name": "Mangakuri",
       "status": "manual_port_required",
       "ruleIds": []
     },
