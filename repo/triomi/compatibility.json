@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1915,
+    "androidPackages": 1931,
     "ported": 18,
-    "manualPortRequired": 1897,
+    "manualPortRequired": 1913,
     "trackedRules": 22
   },
   "extensions": [
@@ -83,6 +83,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.cinblue",
       "name": "Cin.blue",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.cloudinsect",
+      "name": "CloudInsect",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -454,7 +460,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.inkrush",
-      "name": "INKRUSH",
+      "name": "Inkwell",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -538,7 +544,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.koharu",
-      "name": "SchaleNetwork",
+      "name": "Koakuma",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -1007,6 +1013,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.all.seanime",
+      "name": "Seanime",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.all.seinagi",
       "name": "Seinagi",
       "status": "manual_port_required",
@@ -1235,6 +1247,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.yskcomics",
       "name": "YSK Comics",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.zealplane",
+      "name": "ZealPlane",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -2381,6 +2399,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.frierenonline",
       "name": "Frieren Online",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.fropi",
+      "name": "Fropi",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -5193,6 +5217,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.es.echomanga",
+      "name": "EchoManga",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.es.elvosque",
       "name": "El Vosque",
       "status": "manual_port_required",
@@ -5775,6 +5805,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.es.shonensemanal",
+      "name": "Shonen Semanal",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.es.sinergiasincontrol",
       "name": "Sinergia sin control",
       "status": "manual_port_required",
@@ -5897,6 +5933,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.es.yupmanga",
       "name": "Yupmanga",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.es.yuriisland",
+      "name": "YuriIsland",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -6184,7 +6226,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.fr.mangasoriginesfr",
-      "name": "Mangas-Origines.fr",
+      "name": "Mangas Kaï",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -6197,6 +6239,18 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.fr.mangasscans",
       "name": "Mangas Scans",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.fr.nebulascans",
+      "name": "Nebula Scans",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.fr.noblescans",
+      "name": "Noble Scans",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -6983,6 +7037,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.id.themanga",
       "name": "TheManga",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.id.thrivemoe",
+      "name": "Thrive.moe",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -9249,6 +9309,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.ru.rutoki",
+      "name": "Rutoki",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.ru.seimanga",
       "name": "SeiManga",
       "status": "manual_port_required",
@@ -9293,6 +9359,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.ru.wamanga",
       "name": "WaManga",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ru.webfandom",
+      "name": "Web Fandom",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -9491,6 +9563,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.th.mangastep",
       "name": "Mangastep",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.th.mangasuper",
+      "name": "MangaSuper",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -10419,6 +10497,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.vi.dede",
+      "name": "DeDe",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.vi.dilib",
       "name": "Dilib",
       "status": "manual_port_required",
@@ -10439,6 +10523,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.vi.dualeotruyen",
       "name": "Dua Leo Truyen",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.vi.fapmanga",
+      "name": "FapManga",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -10625,12 +10715,6 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.vi.meosua",
       "name": "MeoSua",
-      "status": "manual_port_required",
-      "ruleIds": []
-    },
-    {
-      "packageName": "eu.kanade.tachiyomi.extension.vi.metruyen18sbs",
-      "name": "MeTruyen18",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -11175,6 +11259,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.huakacomic",
+      "name": "Huaka Comic",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.zh.ikanmh",
       "name": "Ikanmh",
       "status": "manual_port_required",
@@ -11349,6 +11439,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.zh.mh160",
       "name": "Manhua160",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.mhkami",
+      "name": "MHkami",
       "status": "manual_port_required",
       "ruleIds": []
     },
