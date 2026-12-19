@@ -36,10 +36,9 @@
     },
     {
       "name": "Suwayomi",
-      "format": "legacy",
-      "indexUrl": "https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/repo/index.min.json",
-      "assetBaseUrl": "https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/repo",
-      "iconBaseUrl": "https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/repo/icon",
+      "format": "modern",
+      "indexUrl": "https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/repo/index.json",
+      "expectedSigningKey": "263228f0827ca0b66e8aad8eba50d71c0f13927fe6912520f8a05f19667283bc",
       "website": "https://github.com/Suwayomi/tachiyomi-extension",
       "priority": 90
     },
@@ -54,12 +53,30 @@
     }
   ],
   "excludedRepositories": [
-    {"name": "Zosetsu", "reason": "Published index URL returns HTTP 404"},
-    {"name": "Yuzono manga-repo", "reason": "Repository now contains only migration placeholders"},
-    {"name": "Mihonyomi Komga", "reason": "Same package is already newer in Keiyoushi"},
-    {"name": "stevenyomi CopyManga", "reason": "Same package is older than copymanga-copy20"},
-    {"name": "cofedream CopyManga", "reason": "Same package is version 1.4.18; TheNano/LittleSurvival copymanga-copy20 is version 1.4.83"},
-    {"name": "LIVID Adult Extensions", "reason": "Aniyomi video extensions are not compatible with Mihon manga sources"}
+    {
+      "name": "Zosetsu",
+      "reason": "Published index URL returns HTTP 404"
+    },
+    {
+      "name": "Yuzono manga-repo",
+      "reason": "Repository now contains only migration placeholders"
+    },
+    {
+      "name": "Mihonyomi Komga",
+      "reason": "Same package is already newer in Keiyoushi"
+    },
+    {
+      "name": "stevenyomi CopyManga",
+      "reason": "Same package is older than copymanga-copy20"
+    },
+    {
+      "name": "cofedream CopyManga",
+      "reason": "Same package is version 1.4.18; TheNano/LittleSurvival copymanga-copy20 is version 1.4.83"
+    },
+    {
+      "name": "LIVID Adult Extensions",
+      "reason": "Aniyomi video extensions are not compatible with Mihon manga sources"
+    }
   ],
   "custom": {
     "repositoryBaseUrl": "https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo",
@@ -67,8 +84,8 @@
       {
         "repository": "Hyperion E-Hentai",
         "sourceInfo": "config/ehentai-source-info.json",
-        "apk": "apk/tachiyomi-en.ehentai-v1.6.36.apk",
-        "jar": "jar/tachiyomi-en.ehentai-v1.6.36.jar",
+        "apk": "apk/tachiyomi-en.ehentai-v1.6.38.apk",
+        "jar": "jar/tachiyomi-en.ehentai-v1.6.38.jar",
         "icon": "icon-eu.kanade.tachiyomi.extension.en.ehentai.png"
       },
       {
@@ -114,4 +131,3 @@
     }
   ]
 }
-

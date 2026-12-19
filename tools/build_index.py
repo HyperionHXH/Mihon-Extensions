@@ -119,7 +119,10 @@ def legacy_to_modern(entry: dict[str, Any], repository: dict[str, Any]) -> dict[
 
 
 def load_repository(repository: dict[str, Any]) -> tuple[list[dict[str, Any]], str | None]:
-    document = fetch_json(repository["indexUrl"])
+    try:
+        document = fetch_json(repository["indexUrl"])
+    except OSError as error:
+        raise ValueError(f"{repository['name']} index ({repository['indexUrl']}): {error}") from error
     if repository["format"] == "modern":
         expected = repository.get("expectedSigningKey")
         actual = str(document.get("signingKey", "")).replace(":", "").lower()

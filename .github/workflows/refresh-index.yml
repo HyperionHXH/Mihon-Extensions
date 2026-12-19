@@ -12,6 +12,8 @@ on:
       - "repo/icon-*"
       - "repo/komikku/**"
       - "tools/build_index.py"
+      - "tools/sync_ehentai.py"
+      - "tools/archive_extensions.py"
       - "tools/validate_index.py"
       - "tools/security_scan.py"
   workflow_dispatch:
@@ -44,28 +46,45 @@ jobs:
       - name: Scan tracked files
         run: python tools/security_scan.py
 
-      - name: Verify maintained E-Hentai certificate
+      - name: Check out published E-extensions artifacts
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: HyperionHXH/E-extensions
+          ref: repo
+          path: published-extensions
+          persist-credentials: false
+
+      - name: Verify and sync maintained E-Hentai
         run: |
           apksigner=$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)
-          test -x "$apksigner"
-          eh_apk=$(find repo/apk -maxdepth 1 -type f -name 'tachiyomi-en.ehentai-v*.apk' | sort -V | tail -n 1)
-          test -n "$eh_apk"
-          cert=$($apksigner verify --print-certs "$eh_apk" | awk '/SHA-256 digest:/ {print tolower($NF); exit}')
-          test "$cert" = "d70301d33161d183345fa7cd4d651cd0ff892ea9be280e7a4df4f3c532d02c54"
+          aapt=$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -n 1)
+          test -x "$apksigner" && test -x "$aapt" || exit 1
+          python tools/sync_ehentai.py published-extensions --apksigner "$apksigner" --aapt "$aapt"
 
       - name: Rebuild and validate index
         run: |
           python tools/build_index.py
           python tools/build_triomi.py
           python tools/build_triomi.py --check
-          python tools/validate_index.py --check-urls --url-report repo/url-report.json
+          python tools/validate_index.py --check-urls --check-staged-assets --url-report repo/url-report.json
 
       - name: Prepare verified index bundle
         run: |
-          mkdir index-bundle
-          cp repo/index.json repo/index.min.json repo/repo.json repo/checksums.json repo/build-report.json repo/url-report.json index-bundle/
-          cp -R repo/komikku index-bundle/komikku
-          cp -R repo/triomi index-bundle/triomi
+          mkdir -p index-bundle/config index-bundle/repo/{apk,jar}
+          cp config/sources.json config/ehentai-source-info.json index-bundle/config/
+          cp repo/index.json repo/index.min.json repo/repo.json repo/checksums.json repo/build-report.json repo/url-report.json index-bundle/repo/
+          cp -R repo/komikku repo/triomi index-bundle/repo/
+          python - <<'PY'
+          import json
+          import shutil
+          from pathlib import Path
+
+          config = json.loads(Path("config/sources.json").read_text(encoding="utf-8"))
+          eh = next(entry for entry in config["custom"]["extensions"] if entry["repository"] == "Hyperion E-Hentai")
+          for kind in ("apk", "jar"):
+              source = Path("repo") / eh[kind]
+              shutil.copyfile(source, Path("index-bundle") / source)
+          PY
           (cd index-bundle && find . -type f ! -name sha256sums.txt -print0 | sort -z | xargs -0 sha256sum > sha256sums.txt)
 
       - name: Upload verified index bundle
@@ -83,8 +102,10 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Check out repository for publishing
+      - name: Check out the validated revision for publishing
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
 
       - name: Download index bundle
         uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
@@ -95,16 +116,15 @@ jobs:
       - name: Verify and install index bundle
         run: |
           (cd index-bundle && sha256sum -c sha256sums.txt)
-          cp index-bundle/*.json repo/
-          rm -rf repo/komikku
-          cp -R index-bundle/komikku repo/komikku
-          rm -rf repo/triomi
-          cp -R index-bundle/triomi repo/triomi
+          rm -rf repo/komikku repo/triomi
+          cp -R index-bundle/config index-bundle/repo .
 
       - name: Commit refreshed index
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add repo/index.json repo/index.min.json repo/repo.json repo/checksums.json repo/build-report.json repo/url-report.json repo/komikku repo/triomi
-          git diff --cached --quiet || git commit -m "Refresh extension index"
-          git push
+          git add config/sources.json config/ehentai-source-info.json repo/index.json repo/index.min.json repo/repo.json repo/checksums.json repo/build-report.json repo/url-report.json repo/komikku repo/triomi repo/apk/tachiyomi-en.ehentai-v*.apk repo/jar/tachiyomi-en.ehentai-v*.jar
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh extension index"
+            git push origin HEAD:main
+          fi

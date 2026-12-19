@@ -13,6 +13,8 @@ import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
 
+from build_index import read_json, sha256
+
 
 PACKAGE = re.compile(r"^[a-zA-Z][a-zA-Z0-9_]*(?:\.[a-zA-Z][a-zA-Z0-9_]*)+$")
 USER_AGENT = "HyperionHXH-Mihon-Extensions/1.0"
@@ -63,6 +65,8 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("index", type=Path, nargs="?", default=Path("repo/index.json"))
     parser.add_argument("--check-urls", action="store_true")
+    parser.add_argument("--check-staged-assets", action="store_true",
+                        help="Verify local release files that will be uploaded with this index")
     parser.add_argument("--workers", type=int, default=24)
     parser.add_argument("--url-report", type=Path)
     args = parser.parse_args()
@@ -88,8 +92,22 @@ def main() -> int:
     errors.extend(validate_komikku_repositories(args.index.parent / "komikku"))
     if args.check_urls:
         work = [(extension["packageName"], extension["resources"]["apkUrl"]) for extension in extensions]
+        staged = {}
+        if args.check_staged_assets:
+            config = read_json(Path("config/sources.json"))["custom"]
+            base = config["repositoryBaseUrl"].rstrip("/")
+            checksums = read_json(args.index.with_name("checksums.json"))
+            for entry in config["extensions"]:
+                for kind in ("apk", "jar"):
+                    relative = entry[kind]
+                    path = args.index.parent / relative
+                    status = "ok" if path.is_file() and sha256(path) == checksums.get(relative) else "staged file missing or checksum mismatch"
+                    staged[f"{base}/{relative}"] = status
+                    if status != "ok":
+                        errors.append(f"{status}: {relative}")
         with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as executor:
-            results = list(executor.map(check_url, work))
+            results = [(*item, staged[item[1]]) for item in work if item[1] in staged]
+            results.extend(executor.map(check_url, (item for item in work if item[1] not in staged)))
         failures = [
             {"packageName": package_name, "url": url, "error": status}
             for package_name, url, status in results
@@ -97,9 +115,11 @@ def main() -> int:
         ]
         if args.url_report:
             args.url_report.parent.mkdir(parents=True, exist_ok=True)
+            staged_count = sum(url in staged for _, url, _ in results)
             args.url_report.write_text(json.dumps({
                 "checked": len(results),
-                "reachable": len(results) - len(failures),
+                "reachable": sum(url not in staged and status == "ok" for _, url, status in results),
+                "staged": staged_count,
                 "failed": failures,
             }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         errors.extend(f"unreachable {item['packageName']}: {item['error']} {item['url']}" for item in failures)

@@ -22,6 +22,8 @@ https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo/index.m
 
 上游会轮换 GitHub Release，旧索引中的 APK/JAR 链接可能已返回 404，而同包或更新版本仍在维护。定时刷新从每周改为每日，沿用原来的完整目录生成器（`python tools/build_index.py`），从 `config/sources.json` 已配置且签名指纹匹配的现代索引读取明确的 APK/JAR 下载地址，并保留现有自维护、归档与来源去重策略。不猜测 tag，不提供硬编码备用链接，不改变客户端信任。目录生成及全量 URL 检查全部成功后才发布完整索引；失败时不发布部分结果。插件目录元数据更新不等于自动安装或升级设备上的插件，实际安装仍由客户端和用户控制。
 
+E-Hentai 由每日索引刷新从 [E-extensions](https://github.com/HyperionHXH/E-extensions/tree/repo) 同步。新版 APK/JAR 必须通过校验值、APK 版本和原签名验证，验证后和主索引、Komikku 专用索引一起更新。
+
 APK 下载失败、APK 静态签名不通过、兼容宿主无法加载，以及内容网站不可用是不同阶段；刷新索引只修复失效下载地址，不保证所有插件或内容网站可用。客户端仍须验证 APK 原签名，桌面原生 JAR 仍须单独确认来源与内容指纹。日志及仓库不得记录账号或凭据。
 
 ### Komikku 的归属显示
@@ -160,7 +162,7 @@ python -m unittest discover -s tools -p "test_build_triomi.py"
 - 每个已归档插件保留当前版和上一版。即使上游仓库删除插件，最后归档版本仍会继续出现在本索引中。
 - 自维护的 E-Hentai 和 Super Hentais 扩展的 APK/JAR 与图标放在 `repo/`，方便 Mihon 与 Suwayomi 使用同一索引。
 - PixEz 已从当前索引下架并在 GitHub 上归档；其源码和历史 Release 保留在 [PixEz-extensions](https://github.com/HyperionHXH/PixEz-extensions)，不再随本合集自动安装。
-- GitHub Actions 每周刷新索引和归档，并检查包名、版本号、源信息、重复项和所有 APK 下载地址。
+- GitHub Actions 每日刷新索引、每周刷新归档，并检查包名、版本号、源信息、重复项和 APK 下载地址。
 - 所有推送和拉取请求都会扫描常见凭据格式；工作流依赖固定到审核过的提交 SHA。
 - 已失效、只剩迁移占位符、来源不明或存在更新版本的仓库会排除并记录原因。
 
