@@ -175,6 +175,49 @@ class ArchiveExtensionsTest(unittest.TestCase):
         )
         self.assertEqual(failures, [])
 
+    def test_archive_accepts_only_the_configured_certificate_transition(self):
+        old = "a" * 64
+        new = "b" * 64
+        extension = self.extension("1.6.2", "2", "https://upstream/new.apk")
+        extension["resources"].pop("iconUrl")
+        package_name = extension["packageName"]
+        existing = {"versions": [{
+            "versionCode": "1", "versionName": "1.6.1",
+            "apk": {"signingCertificateSha256": old},
+        }]}
+        config = self.archive_config()
+        config["signingTransitions"] = {package_name: {
+            "from": old, "to": new, "minimumVersionCode": 2,
+        }}
+
+        def download(_url, destination, _timeout):
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_bytes(b"apk")
+
+        def verify(_path, _entry, _signer, _aapt, expected):
+            if expected != new:
+                raise ValueError("signing certificate changed")
+            return new
+
+        with tempfile.TemporaryDirectory() as temp_dir, \
+                mock.patch.object(archive, "download", side_effect=download), \
+                mock.patch.object(archive, "verify_apk", side_effect=verify):
+            for code, name, accepted in (("1", package_name, False),
+                                         ("2", "eu.kanade.other", False),
+                                         ("2", package_name, True)):
+                with self.subTest(code=code, package=name):
+                    entry = {**extension, "versionCode": code, "packageName": name}
+                    package, _, failures = archive.archive_extension(
+                        entry, existing, Path(temp_dir), "owner/repo", config, "apksigner", "aapt",
+                    )
+                    if accepted:
+                        self.assertEqual(failures, [])
+                        self.assertEqual([v["apk"]["signingCertificateSha256"]
+                                          for v in package["versions"]], [new, old])
+                    else:
+                        self.assertIsNone(package)
+                        self.assertEqual(failures, ["APK: signing certificate changed"])
+
     def test_existing_package_keeps_its_original_shard(self):
         extension = self.extension("1.6.3", "3", "https://upstream/new.apk")
         extension["resources"].pop("iconUrl")

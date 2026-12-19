@@ -11,7 +11,7 @@
 
 - Source code: <https://github.com/HyperionHXH/E-extensions>
 - Package: `eu.kanade.tachiyomi.extension.en.ehentai`
-- Komikku single-source repository: <https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo/komikku/ehentai/repo.json> (certificate `d70301d3...d02c54`)
+- Unified Hyperion repository: <https://raw.githubusercontent.com/HyperionHXH/E-extensions/repo/index.json> (certificate `d70301d3...d02c54`). The old Komikku entry remains available.
 - The local APK/JAR are built from the source repository above. Account cookies and login values are never stored here.
 
 ## Super Hentais
@@ -19,7 +19,7 @@
 - Maintained source code: <https://github.com/HyperionHXH/E-extensions/tree/main/src/pt/superhentais>
 - Historical implementation: <https://github.com/kevin01523/tachiyomi-extensions/tree/c6278d246/src/pt/supermangas>
 - Package: `eu.kanade.tachiyomi.extension.pt.superhentais`
-- The source keeps the historical source ID and was migrated to the current KeiSource API. The APK, JAR and icon are built locally from the maintained source.
+- The source keeps the historical source ID. From version 1.6.2, E-extensions builds the APK and JAR from the maintained source and publishes them under the Hyperion certificate.
 
 ## Archived PixEz
 

@@ -80,6 +80,7 @@
   ],
   "custom": {
     "repositoryBaseUrl": "https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo",
+    "signingKey": "d70301d33161d183345fa7cd4d651cd0ff892ea9be280e7a4df4f3c532d02c54",
     "extensions": [
       {
         "repository": "Hyperion E-Hentai",

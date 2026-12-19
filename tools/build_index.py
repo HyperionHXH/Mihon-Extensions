@@ -71,7 +71,9 @@ def local_extension(info: dict[str, Any], custom: dict[str, Any], base_url: str)
         "extensionLib": info["extensionLib"],
         "versionCode": str(info["versionCode"]),
         "versionName": info["versionName"],
-        "contentWarning": "CONTENT_WARNING_NSFW" if info["contentWarning"] == 3 else "CONTENT_WARNING_MIXED",
+        "contentWarning": {
+            1: "CONTENT_WARNING_SAFE", 2: "CONTENT_WARNING_MIXED", 3: "CONTENT_WARNING_NSFW",
+        }[info["contentWarning"]],
         "sources": sources,
         "_repository": custom["repository"],
         "_priority": 1000,

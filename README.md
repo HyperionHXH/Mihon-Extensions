@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo/index.m
 
 上游会轮换 GitHub Release，旧索引中的 APK/JAR 链接可能已返回 404，而同包或更新版本仍在维护。定时刷新从每周改为每日，沿用原来的完整目录生成器（`python tools/build_index.py`），从 `config/sources.json` 已配置且签名指纹匹配的现代索引读取明确的 APK/JAR 下载地址，并保留现有自维护、归档与来源去重策略。不猜测 tag，不提供硬编码备用链接，不改变客户端信任。目录生成及全量 URL 检查全部成功后才发布完整索引；失败时不发布部分结果。插件目录元数据更新不等于自动安装或升级设备上的插件，实际安装仍由客户端和用户控制。
 
-E-Hentai 由每日索引刷新从 [E-extensions](https://github.com/HyperionHXH/E-extensions/tree/repo) 同步。新版 APK/JAR 必须通过校验值、APK 版本和原签名验证，验证后和主索引、Komikku 专用索引一起更新。
+Hyperion 自维护插件由每日索引刷新从 [E-extensions](https://github.com/HyperionHXH/E-extensions/tree/repo) 同步。新版 APK/JAR 必须通过校验值、APK 版本和 Hyperion 正式签名验证，验证后与聚合索引一起更新。
 
 APK 下载失败、APK 静态签名不通过、兼容宿主无法加载，以及内容网站不可用是不同阶段；刷新索引只修复失效下载地址，不保证所有插件或内容网站可用。客户端仍须验证 APK 原签名，桌面原生 JAR 仍须单独确认来源与内容指纹。日志及仓库不得记录账号或凭据。
 
@@ -30,22 +30,15 @@ APK 下载失败、APK 静态签名不通过、兼容宿主无法加载，以及
 
 主聚合索引包含 E-Hentai、拷贝漫画和自维护 Komiic，Mihon/Suwayomi 可从主入口安装和检查更新。Komikku 的扩展管理器按“包名 + 仓库声明的签名指纹”匹配已安装 APK，每个仓库只能声明一个指纹；主聚合入口声明 Keiyoushi 签名，因此独立签名扩展可能显示“无归属”或无法识别更新。E-Hentai 和自维护 Komiic 使用正式发布证书。
 
-Komikku 使用下列同仓库入口匹配相应 APK 的签名；它们与主索引共用下载文件：
+Komikku 只需添加一个 **Hyperion 自维护入口**，即可检查 E-Hentai、Komiic 和 Super Hentais 的更新：
 
 ```text
-https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo/komikku/ehentai/repo.json
-https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo/komikku/copymanga/repo.json
+https://raw.githubusercontent.com/HyperionHXH/E-extensions/repo/index.json
 ```
 
-Komiic（Komikku 签名匹配入口）：
+主聚合入口和原专用入口继续保留。Keiyoushi 与拷贝漫画等上游扩展保留各自签名，不属于 Hyperion 自维护入口。Super Hentais 1.6.1 使用旧证书，不能直接覆盖安装 1.6.2；上游 Komiic 也不能覆盖安装 Hyperion 版。迁移前请先备份。已有 Hyperion 签名的 E-Hentai 和 Komiic 可直接更新。
 
-```text
-https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo/komikku/komiic/repo.json
-```
-
-这些入口由索引刷新工作流自动生成，只包含对应包名，并声明对应 APK 的签名证书；不会重复占用 APK 存储。切换仓库入口不会改变 APK 签名。同签名的自维护版本可更新；上游 Komiic `1.6.10` 的 `versionCode` 为 `106010`，自维护 `1.6.13` 为 `13`，两者签名也不同，不能直接覆盖安装。需要迁移时应先备份并确认数据影响，不能通过改索引签名解决 Android 的签名检查。
-
-Komiic 已由 Hyperion E-extensions 单独维护为 `1.6.13`，正式包保存在本聚合仓库，通过主索引和上面的 Komiic 入口分发。安装后填写官网邮箱和密码，完整填写后会自动验证，也可使用“验证登录状态”选项。设置页显示官网确认的登录状态、检查时间、图片已用额度和下载错误；不会仅凭旧 Cookie 报告登录成功。账号的每日额度、赞助等级和可见章节仍由 Komiic 服务器决定。密码只保存在客户端本地私有设置中，不会上传到 GitHub。
+Komiic 由 Hyperion E-extensions 维护。安装后填写官网邮箱和密码，完整填写后会自动验证，也可使用“验证登录状态”。账号额度、赞助等级和可见章节由站点决定。密码只存于客户端，不会上传到 GitHub。
 
 本机 Suwayomi 已验证游客状态、额度查询及 3 页和 10 页章节下载；真实账号登录和手机 Komikku 界面尚未验证。
 

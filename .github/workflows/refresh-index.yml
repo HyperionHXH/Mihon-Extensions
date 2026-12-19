@@ -12,7 +12,7 @@ on:
       - "repo/icon-*"
       - "repo/komikku/**"
       - "tools/build_index.py"
-      - "tools/sync_ehentai.py"
+      - "tools/sync_hyperion.py"
       - "tools/archive_extensions.py"
       - "tools/validate_index.py"
       - "tools/security_scan.py"
@@ -54,12 +54,12 @@ jobs:
           path: published-extensions
           persist-credentials: false
 
-      - name: Verify and sync maintained E-Hentai
+      - name: Verify and sync Hyperion releases
         run: |
           apksigner=$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)
           aapt=$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -n 1)
           test -x "$apksigner" && test -x "$aapt" || exit 1
-          python tools/sync_ehentai.py published-extensions --apksigner "$apksigner" --aapt "$aapt"
+          python tools/sync_hyperion.py published-extensions --apksigner "$apksigner" --aapt "$aapt"
 
       - name: Rebuild and validate index
         run: |
@@ -71,7 +71,7 @@ jobs:
       - name: Prepare verified index bundle
         run: |
           mkdir -p index-bundle/config index-bundle/repo/{apk,jar}
-          cp config/sources.json config/ehentai-source-info.json index-bundle/config/
+          cp config/sources.json index-bundle/config/
           cp repo/index.json repo/index.min.json repo/repo.json repo/checksums.json repo/build-report.json repo/url-report.json index-bundle/repo/
           cp -R repo/komikku repo/triomi index-bundle/repo/
           python - <<'PY'
@@ -80,10 +80,10 @@ jobs:
           from pathlib import Path
 
           config = json.loads(Path("config/sources.json").read_text(encoding="utf-8"))
-          eh = next(entry for entry in config["custom"]["extensions"] if entry["repository"] == "Hyperion E-Hentai")
-          for kind in ("apk", "jar"):
-              source = Path("repo") / eh[kind]
-              shutil.copyfile(source, Path("index-bundle") / source)
+          for entry in config["custom"]["extensions"]:
+              for kind in ("sourceInfo", "apk", "jar"):
+                  source = Path(entry[kind]) if kind == "sourceInfo" else Path("repo") / entry[kind]
+                  shutil.copyfile(source, Path("index-bundle") / source)
           PY
           (cd index-bundle && find . -type f ! -name sha256sums.txt -print0 | sort -z | xargs -0 sha256sum > sha256sums.txt)
 
@@ -123,7 +123,7 @@ jobs:
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add config/sources.json config/ehentai-source-info.json repo/index.json repo/index.min.json repo/repo.json repo/checksums.json repo/build-report.json repo/url-report.json repo/komikku repo/triomi repo/apk/tachiyomi-en.ehentai-v*.apk repo/jar/tachiyomi-en.ehentai-v*.jar
+          git add config/sources.json config/*-source-info.json repo/index.json repo/index.min.json repo/repo.json repo/checksums.json repo/build-report.json repo/url-report.json repo/komikku repo/triomi repo/apk repo/jar
           if ! git diff --cached --quiet; then
             git commit -m "Refresh extension index"
             git push origin HEAD:main

@@ -8,5 +8,12 @@
   "releaseTagPrefix": "extension-archive",
   "maxWorkers": 8,
   "requestTimeoutSeconds": 90,
-  "retainRemovedPackages": true
+  "retainRemovedPackages": true,
+  "signingTransitions": {
+    "eu.kanade.tachiyomi.extension.pt.superhentais": {
+      "from": "0b70a33046b49ce49e6d43c68efa6d9c80b1c56cc88e7aec113fa737ee72afa6",
+      "to": "d70301d33161d183345fa7cd4d651cd0ff892ea9be280e7a4df4f3c532d02c54",
+      "minimumVersionCode": 2
+    }
+  }
 }

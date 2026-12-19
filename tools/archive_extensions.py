@@ -259,13 +259,12 @@ def archive_extension(
     apk_path = asset_dir / apk_name
     try:
         download(apk_url, apk_path, int(config["requestTimeoutSeconds"]))
-        certificate = verify_apk(
-            apk_path,
-            extension,
-            apksigner,
-            aapt,
-            previous_certificate(existing),
-        )
+        expected_certificate = previous_certificate(existing)
+        transition = config.get("signingTransitions", {}).get(package_name)
+        if (transition and expected_certificate == transition["from"]
+                and int(extension["versionCode"]) >= transition["minimumVersionCode"]):
+            expected_certificate = transition["to"]
+        certificate = verify_apk(apk_path, extension, apksigner, aapt, expected_certificate)
     except (OSError, ValueError) as error:
         apk_path.unlink(missing_ok=True)
         return None, uploads, [f"APK: {error}"]
