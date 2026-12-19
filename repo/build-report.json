@@ -113,7 +113,7 @@
     }
   ],
   "archive": {
-    "mirrored": 1,
+    "mirrored": 0,
     "recovered": 185,
     "retainedPackages": 1388,
     "retainedVersions": 1388
