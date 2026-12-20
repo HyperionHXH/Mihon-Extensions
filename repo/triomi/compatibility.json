@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1931,
+    "androidPackages": 1932,
     "ported": 18,
-    "manualPortRequired": 1913,
+    "manualPortRequired": 1914,
     "trackedRules": 22
   },
   "extensions": [
@@ -311,6 +311,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.gocomics",
       "name": "GoComics",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.googledrive",
+      "name": "Google Drive",
       "status": "manual_port_required",
       "ruleIds": []
     },
