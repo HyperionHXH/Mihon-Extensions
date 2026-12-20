@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1932,
+    "androidPackages": 1931,
     "ported": 18,
-    "manualPortRequired": 1914,
+    "manualPortRequired": 1913,
     "trackedRules": 22
   },
   "extensions": [
@@ -4541,12 +4541,6 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.stonescape",
       "name": "StoneScape",
-      "status": "manual_port_required",
-      "ruleIds": []
-    },
-    {
-      "packageName": "eu.kanade.tachiyomi.extension.en.streamexunoriginal",
-      "name": "StreameX (unoriginal)",
       "status": "manual_port_required",
       "ruleIds": []
     },

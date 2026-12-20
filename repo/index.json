@@ -7580,13 +7580,13 @@
         "name": "Dilar",
         "packageName": "eu.kanade.tachiyomi.extension.ar.dilar",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-ar.dilar-v1.6.23.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-ar.dilar-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/dilar/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-ar.dilar-v1.6.23.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-ar.dilar-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -16790,176 +16790,122 @@
         "name": "Kagane",
         "packageName": "eu.kanade.tachiyomi.extension.all.kagane",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.kagane-v1.6.43.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/kagane/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.kagane-v1.6.43.jar"
+          "apkUrl": "https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-3/eu.kanade.tachiyomi.extension.all.kagane--v1.6.31--c31.apk",
+          "iconUrl": "https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-3/eu.kanade.tachiyomi.extension.all.kagane--icon.png",
+          "jarUrl": "https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-3/eu.kanade.tachiyomi.extension.all.kagane--v1.6.31--c31.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106043",
-        "versionName": "1.6.43",
+        "versionCode": "31",
+        "versionName": "1.6.31",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "4024736764982024684",
             "name": "Kagane",
             "language": "en",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "1157710231944574609",
             "name": "Kagane",
             "language": "ja",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "1720654391539317254",
             "name": "Kagane",
             "language": "ko",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "538178062602483073",
             "name": "Kagane",
             "language": "zh",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "6291099060619088371",
             "name": "Kagane",
             "language": "es",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "3249170492103400191",
             "name": "Kagane",
             "language": "es-419",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "6053574930456302165",
             "name": "Kagane",
             "language": "fr",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "253007717341293260",
             "name": "Kagane",
             "language": "de",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "3281832279225761326",
             "name": "Kagane",
             "language": "pt",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "8929946374100381402",
             "name": "Kagane",
             "language": "pt-BR",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "8751507648303673848",
             "name": "Kagane",
             "language": "ru",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "1471532184931679941",
             "name": "Kagane",
             "language": "it",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "7702420917357144001",
             "name": "Kagane",
             "language": "id",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "8791972639916297003",
             "name": "Kagane",
             "language": "vi",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "2006734767320263070",
             "name": "Kagane",
             "language": "th",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "1008382500205235233",
             "name": "Kagane",
             "language": "pl",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "9016992318016575502",
             "name": "Kagane",
             "language": "hi",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           },
           {
             "id": "7861921616625741963",
             "name": "Kagane",
             "language": "ar",
-            "homeUrl": "https://kagane.moe",
-            "mirrorUrls": [
-              "https://kagane.moe"
-            ]
+            "homeUrl": "https://kagane.to"
           }
         ]
       },
@@ -23998,13 +23944,13 @@
         "name": "MangaBlackCat",
         "packageName": "eu.kanade.tachiyomi.extension.th.onemanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-th.onemanga-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-th.onemanga-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/th/mangablackcat/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-th.onemanga-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-th.onemanga-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -28467,13 +28413,13 @@
         "name": "MangoLibreria",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectormonline",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.lectormonline-v1.6.6.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-es.lectormonline-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/lectormonline/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.lectormonline-v1.6.6.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-es.lectormonline-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -41031,27 +40977,6 @@
         ]
       },
       {
-        "name": "StreameX (unoriginal)",
-        "packageName": "eu.kanade.tachiyomi.extension.en.streamexunoriginal",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.streamexunoriginal-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/streamexunoriginal/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.streamexunoriginal-v1.6.3.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "4588902933476711975",
-            "name": "StreameX (unoriginal)",
-            "language": "en",
-            "homeUrl": "https://streamex.hn"
-          }
-        ]
-      },
-      {
         "name": "Submanhwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.submanhwa",
         "resources": {
@@ -43165,13 +43090,13 @@
         "name": "Toonkotsu",
         "packageName": "eu.kanade.tachiyomi.extension.en.toonkotsu",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.toonkotsu-v1.6.9.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-en.toonkotsu-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/toonkotsu/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.toonkotsu-v1.6.9.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-en.toonkotsu-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -45118,13 +45043,13 @@
         "name": "VyvyManga",
         "packageName": "eu.kanade.tachiyomi.extension.en.vyvymanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.vyvymanga-v1.6.47.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-en.vyvymanga-v1.6.48.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/vyvymanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.vyvymanga-v1.6.47.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/aaf1397/tachiyomi-en.vyvymanga-v1.6.48.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106047",
-        "versionName": "1.6.47",
+        "versionCode": "106048",
+        "versionName": "1.6.48",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
