@@ -2,7 +2,7 @@
 
 独立的 Mihon / Suwayomi 漫画扩展聚合索引。它汇集当前仍可获取的主流仓库，并额外维护 E-Hentai / ExHentai 与经验证可用的历史来源。上游 APK 保留原下载地址和签名，不重新打包。
 
-## 添加到 Mihon / Suwayomi
+## 添加到 Mihon / Suwayomi / ShinKu
 
 在扩展仓库设置中添加：
 
@@ -10,11 +10,7 @@
 https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo/index.json
 ```
 
-旧版本可尝试：
-
-```text
-https://raw.githubusercontent.com/HyperionHXH/Mihon-Extensions/main/repo/index.min.json
-```
+ShinKu 也添加同一个地址。它通过相邻的 `repo.json` 识别仓库，再用 `index.pb` 获取原 APK 下载地址。只支持旧 `index.min.json` 的客户端可能列出插件却无法下载；建议升级客户端，而不是更换 APK 签名或手动拼下载地址。
 
 如果应用显示扩展未受信任，请在应用内确认扩展签名。聚合仓库包含多个原作者的签名，Mihon 只允许仓库声明一个默认签名，因此非 Keiyoushi 扩展首次安装后可能需要手动信任。不要同时从签名不同的仓库安装同一包名，否则 Android 会拒绝覆盖安装。
 
@@ -37,6 +33,8 @@ https://raw.githubusercontent.com/HyperionHXH/E-extensions/repo/index.json
 ```
 
 主聚合入口和原专用入口继续保留。Keiyoushi 与拷贝漫画等上游扩展保留各自签名，不属于 Hyperion 自维护入口。Super Hentais 1.6.1 使用旧证书，不能直接覆盖安装 1.6.2；上游 Komiic 也不能覆盖安装 Hyperion 版。迁移前请先备份。已有 Hyperion 签名的 E-Hentai 和 Komiic 可直接更新。
+
+需要统一 Hyperion 签名而不是保留上游签名的用户，可选 [Hyperion 全量入口](https://raw.githubusercontent.com/HyperionHXH/E-extensions/hyperion-full/index.json)。它包含自维护插件和从 Keiyoushi 源码构建的版本，不能直接覆盖已安装的 Keiyoushi 签名版本。
 
 Komiic 由 Hyperion E-extensions 维护。安装后填写官网邮箱和密码，完整填写后会自动验证，也可使用“验证登录状态”。账号额度、赞助等级和可见章节由站点决定。密码只存于客户端，不会上传到 GitHub。
 
