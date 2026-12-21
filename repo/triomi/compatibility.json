@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1931,
+    "androidPackages": 1934,
     "ported": 18,
-    "manualPortRequired": 1913,
+    "manualPortRequired": 1916,
     "trackedRules": 22
   },
   "extensions": [
@@ -901,6 +901,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.onisaga",
       "name": "OniSaga",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.onlyhaven",
+      "name": "OnlyHaven",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -2105,6 +2111,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.crowscans",
       "name": "Crow Scans",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.crunchyrollmanga",
+      "name": "Crunchyroll Manga",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -4797,6 +4809,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.en.tsukicomics",
+      "name": "Tsuki Comics",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.en.valirscans",
       "name": "Valir Scans",
       "status": "manual_port_required",
@@ -6448,7 +6466,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.id.ainzscansid",
-      "name": "Ainz Scans ID",
+      "name": "Ainz Scans",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -8026,7 +8044,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.ja.rawxz",
-      "name": "RawNaver",
+      "name": "KissRaw",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -11210,7 +11228,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.zh.favcomic",
-      "name": "FavComic",
+      "name": "Kutoon",
       "status": "manual_port_required",
       "ruleIds": []
     },

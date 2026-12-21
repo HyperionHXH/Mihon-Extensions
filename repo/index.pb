@@ -1,6 +1,6 @@
 
 Hyperion Mihon ExtensionsHYP@9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"1
-/https://github.com/HyperionHXH/Mihon-Extensionsª»À<
+/https://github.com/HyperionHXH/Mihon-Extensionsª†³<
 ¼
 108Read*eu.kanade.tachiyomi.extension.th.one08readÁ
 ehttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-th.one08read-v1.6.2.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/th/one08read/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-th.one08read-v1.6.2.jar"1.6(’¼21.6.28B/²‘£±ƒ“œr108Readth"https://www.108read.com
@@ -10,9 +10,9 @@ bhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-k
 Ç
 	1668Manga,eu.kanade.tachiyomi.extension.th.one668mangaÇ
 ghttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-th.one668manga-v1.6.2.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/th/one668manga/res/mipmap-xxxhdpi/ic_launcher.pngªghttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-th.one668manga-v1.6.2.jar"1.6(’¼21.6.28B0Ú‡œôä†¯Ş0	1668Mangath"https://1668manga.com
-Í
-	177Manhua-eu.kanade.tachiyomi.extension.zh.yiqiqimanhuaÊ
-hhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.yiqiqimanhua-v1.6.1.apkshttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/yiqiqimanhua/res/mipmap-xxxhdpi/ic_launcher.pngªhhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.yiqiqimanhua-v1.6.1.jar"1.6(‘¼21.6.18B2ø–ª¢óÍ‰­=	177æ¼«ç•«zh"https://www.177pica.com
+É
+	177Manhua-eu.kanade.tachiyomi.extension.zh.yiqiqimanhuaÆ
+fhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.yiqiqimanhua-v1.6.2.apkshttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/yiqiqimanhua/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.yiqiqimanhua-v1.6.2.jar"1.6(’¼21.6.28B2ø–ª¢óÍ‰­=	177æ¼«ç•«zh"https://www.177pica.com
 å
 18 Porn Comic2eu.kanade.tachiyomi.extension.en.eighteenporncomicÕ
 mhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.eighteenporncomic-v1.6.1.apkthttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/lib-multisrc/manga18/res/mipmap-xxxhdpi/ic_launcher.pngªmhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.eighteenporncomic-v1.6.1.jar"1.6(‘¼21.6.18B6ŸıÍÒğ‚ŸG18 Porn Comicen"https://18porncomic.com
@@ -99,9 +99,11 @@ hhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-a
 Ï
 Ailura Scans,eu.kanade.tachiyomi.extension.tr.ailurascansÇ
 ghttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-tr.ailurascans-v1.6.3.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/ailurascans/res/mipmap-xxxhdpi/ic_launcher.pngªghttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-tr.ailurascans-v1.6.3.jar"1.6(“¼21.6.38B5ˆ„æ²¿êò³@Ailura Scanstr"https://ailurascans.com
-Ô
-Ainz Scans ID,eu.kanade.tachiyomi.extension.id.ainzscansidÇ
-ghttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.ainzscansid-v1.6.8.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/ainzscansid/res/mipmap-xxxhdpi/ic_launcher.pngªghttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.ainzscansid-v1.6.8.jar"1.6(˜¼21.6.88B9Ü©·ë‹æâ^Ainz Scans IDid"https://v3.ainzscans01.com
+Ç
+
+Ainz Scans,eu.kanade.tachiyomi.extension.id.ainzscansidÃ
+ehttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.ainzscansid-v1.6.9.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/ainzscansid/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.ainzscansid-v1.6.9.jar"1.6(™¼21.6.98B3Ü©·ë‹æâ^
+Ainz Scansid"https://v1.ainzscans.uk
 ¶
 Airibox)eu.kanade.tachiyomi.extension.all.airibox¾
 dhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.airibox-v1.6.1.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/airibox/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.airibox-v1.6.1.jar"1.6(‘¼21.6.18B-ÊğÜ©½Ùı¯yAiriboxall"https://airibox.top
@@ -142,9 +144,9 @@ ihttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-e
 ä
 AllPornComic.io/eu.kanade.tachiyomi.extension.en.allporncomicioÒ
 khttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.allporncomicio-v1.6.65.apkuhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/allporncomicio/res/mipmap-xxxhdpi/ic_launcher.pngªkhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.allporncomicio-v1.6.65.jar"1.6(Ñ¼21.6.658B8÷Ñ¹¼†÷´·\AllPornComic.ioen"https://allporncomic.io
-ğ
-AllPornComics.co1eu.kanade.tachiyomi.extension.all.allporncomicscoØ
-mhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.allporncomicsco-v1.6.65.apkwhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/allporncomicsco/res/mipmap-xxxhdpi/ic_launcher.pngªmhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.allporncomicsco-v1.6.65.jar"1.6(Ñ¼21.6.658B;¾‰İÀ„Ë¨•XAllPornComics.coall"https://allporncomics.co
+ì
+AllPornComics.co1eu.kanade.tachiyomi.extension.all.allporncomicscoÔ
+khttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.allporncomicsco-v1.6.66.apkwhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/allporncomicsco/res/mipmap-xxxhdpi/ic_launcher.pngªkhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.allporncomicsco-v1.6.66.jar"1.6(Ò¼21.6.668B;¾‰İÀ„Ë¨•XAllPornComics.coall"https://allporncomics.co
 Í
 Alpha Manga+eu.kanade.tachiyomi.extension.en.alphamangaÄ
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.alphamanga-v1.6.4.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/alphamanga/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.alphamanga-v1.6.4.jar"1.6(”¼21.6.48B8Ùâ˜éîŞ´’Alpha Mangaen"https://www.alpha-manga.com
@@ -459,9 +461,9 @@ chttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-f
 å
 Bika Manhua (unoriginal)+eu.kanade.tachiyomi.extension.zh.bikamanhuaÄ
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.bikamanhua-v1.6.5.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/bikamanhua/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.bikamanhua-v1.6.5.jar"1.6(•¼21.6.58BCÎé»˜²…É|å“”å’”æ¼«ç”» (unoriginal)zh"https://m.bikamanhua.com
-â
-BILIBILI MANGA.eu.kanade.tachiyomi.extension.zh.bilibilimangaÍ
-ihttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.bilibilimanga-v1.6.0.apkthttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/bilibilimanga/res/mipmap-xxxhdpi/ic_launcher.pngªihttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.bilibilimanga-v1.6.0.jar"1.6(¼21.6.08B>º¦”ÏÜÈëµ1å“”å“©å“”å“©æ¼«ç”»zh"https://manga.bilibili.com
+Ş
+BILIBILI MANGA.eu.kanade.tachiyomi.extension.zh.bilibilimangaÉ
+ghttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.bilibilimanga-v1.6.1.apkthttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/bilibilimanga/res/mipmap-xxxhdpi/ic_launcher.pngªghttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.bilibilimanga-v1.6.1.jar"1.6(‘¼21.6.18B>º¦”ÏÜÈëµ1å“”å“©å“”å“©æ¼«ç”»zh"https://manga.bilibili.com
 É
 	BiliManga*eu.kanade.tachiyomi.extension.zh.bilimangaÃ
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.bilimanga-v1.6.18.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/bilimanga/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.bilimanga-v1.6.18.jar"1.6(¢¼21.6.188B7¾‡ïƒËÈ•eå—¶å“©æ¼«ç•«zh"https://www.bilimanga.net
@@ -659,9 +661,9 @@ chttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-e
 ³
 Cocomic(eu.kanade.tachiyomi.extension.en.cocomic½
 dhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.cocomic-v1.6.68.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/cocomic/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.cocomic-v1.6.68.jar"1.6(Ô¼21.6.688B+±­³ß¸´ˆ˜1Cocomicen"https://cocomic.co
-Ô
-Code Arc Mangas(eu.kanade.tachiyomi.extension.es.codearc»
-chttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.codearc-v1.6.4.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/codearc/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.codearc-v1.6.4.jar"1.6(”¼21.6.48BG¡·€À¼šLCode Arc Mangases"&https://mangas.codearctraducciones.com
+Ğ
+Code Arc Mangas(eu.kanade.tachiyomi.extension.es.codearc·
+ahttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-es.codearc-v1.6.5.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/codearc/res/mipmap-xxxhdpi/ic_launcher.pngªahttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-es.codearc-v1.6.5.jar"1.6(•¼21.6.58BG¡·€À¼šLCode Arc Mangases"&https://mangas.codearctraducciones.com
 ¼
 
 Codex Zero*eu.kanade.tachiyomi.extension.es.codexzero¸
@@ -888,9 +890,9 @@ ihttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-e
 º
 Cookmana)eu.kanade.tachiyomi.extension.ko.cookmana¾
 dhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ko.cookmana-v1.6.0.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ko/cookmana/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ko.cookmana-v1.6.0.jar"1.6(¼21.6.08B0æ·¹–¦À·–	Cookmanako"https://cookmana12.com
-°
-Coolmic(eu.kanade.tachiyomi.extension.en.coolmic»
-chttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.coolmic-v1.6.3.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/coolmic/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.coolmic-v1.6.3.jar"1.6(“¼21.6.38B+¡¸©£î‚Í¡ICoolmicen"https://coolmic.me
+¬
+Coolmic(eu.kanade.tachiyomi.extension.en.coolmic·
+ahttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-en.coolmic-v1.6.4.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/coolmic/res/mipmap-xxxhdpi/ic_launcher.pngªahttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-en.coolmic-v1.6.4.jar"1.6(”¼21.6.48B+¡¸©£î‚Í¡ICoolmicen"https://coolmic.me
 ®
 Coomer(eu.kanade.tachiyomi.extension.all.coomer»
 chttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.coomer-v1.6.6.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/coomer/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.coomer-v1.6.6.jar"1.6(–¼21.6.68B*÷Æ½¤¼„ÆúxCoomerall"https://coomer.st
@@ -935,6 +937,9 @@ ehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-i
 Crow Scans*eu.kanade.tachiyomi.extension.en.crowscans¸
 ’https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-3/eu.kanade.tachiyomi.extension.en.crowscans--v1.4.32--c32.apkŠhttps://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-3/eu.kanade.tachiyomi.extension.en.crowscans--icon.pngª’https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-3/eu.kanade.tachiyomi.extension.en.crowscans--v1.4.32--c32.jar"1.4( 21.4.328B1ôà‰µÉ“ŸŞ
 Crow Scansen"https://crowscans.xyz
+í
+Crunchyroll Manga1eu.kanade.tachiyomi.extension.en.crunchyrollmangaÒ
+jhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-en.crunchyrollmanga-v1.6.0.apkwhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/crunchyrollmanga/res/mipmap-xxxhdpi/ic_launcher.pngªjhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-en.crunchyrollmanga-v1.6.0.jar"1.6(¼21.6.08B>â¶ôÓ‡æ¦Ü(Crunchyroll Mangaen"https://www.crunchyroll.com
 ğ
 CrunchyScan (unoriginal),eu.kanade.tachiyomi.extension.fr.crunchyscanÑ
 ghttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-fr.crunchyscan-v1.6.3.apk|https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/crunchyscanunoriginal/res/mipmap-xxxhdpi/ic_launcher.pngªghttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-fr.crunchyscan-v1.6.3.jar"1.6(“¼21.6.38B@ØòÅõæ¼ó‹GCrunchyScan (unoriginal)fr"https://crunchyscan.st
@@ -1185,9 +1190,9 @@ ghttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-e
 É
 Dream-Manga+eu.kanade.tachiyomi.extension.en.dreammangaÄ
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.dreammanga-v1.6.1.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/dreammanga/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.dreammanga-v1.6.1.jar"1.6(‘¼21.6.18B4äšÇ±„‹ù…QDream-Mangaen"https://dream-manga.com
-è
-DreamTeams Scans0eu.kanade.tachiyomi.extension.id.dreamteamsscansÓ
-khttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.dreamteamsscans-v1.6.7.apkvhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/dreamteamsscans/res/mipmap-xxxhdpi/ic_launcher.pngªkhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.dreamteamsscans-v1.6.7.jar"1.6(—¼21.6.78B:œ†ø†¥“‹>DreamTeams Scansid"https://dreamteams.space
+â
+DreamTeams Scans0eu.kanade.tachiyomi.extension.id.dreamteamsscansÏ
+ihttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.dreamteamsscans-v1.6.9.apkvhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/dreamteamsscans/res/mipmap-xxxhdpi/ic_launcher.pngªihttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.dreamteamsscans-v1.6.9.jar"1.6(™¼21.6.98B8œ†ø†¥“‹>DreamTeams Scansid"https://dreamteams.ink
 ¿
 DreComi+*eu.kanade.tachiyomi.extension.ja.drecomicsÁ
 ehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.drecomics-v1.6.3.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/drecomics/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.drecomics-v1.6.3.jar"1.6(“¼21.6.38B1èáò¥•ò‚ÕyDreComi+ja"https://drecomi-plus.jp
@@ -1375,9 +1380,6 @@ dhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-v
 §
 Faust&eu.kanade.tachiyomi.extension.uk.faustµ
 ahttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-uk.faust-v1.6.6.apklhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/uk/faust/res/mipmap-xxxhdpi/ic_launcher.pngªahttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-uk.faust-v1.6.6.jar"1.6(–¼21.6.68B,ñôÆûï¶û£:Faustuk"https://faust-web.com
-™
-FavComic)eu.kanade.tachiyomi.extension.zh.favcomic±
-https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-7/eu.kanade.tachiyomi.extension.zh.favcomic--v1.6.2--c2.apk‰https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-7/eu.kanade.tachiyomi.extension.zh.favcomic--icon.pngªhttps://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-7/eu.kanade.tachiyomi.extension.zh.favcomic--v1.6.2--c2.jar"1.6(21.6.28BÊß£ËğÔùËå–œæ¼«æ¼«ç”»zh"https://www.favcomic.com*https://www.favcomic.com*https://www.favcomic.xyz*https://www.favcomic.net*https://www.favcomic.cc
 ²
 Feel Web(eu.kanade.tachiyomi.extension.ja.feelweb»
 chttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.feelweb-v1.6.3.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/feelweb/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.feelweb-v1.6.3.jar"1.6(“¼21.6.38B,º£Èâ³—ƒ¬Feel Webja"https://feelweb.jp
@@ -1672,9 +1674,9 @@ hhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-p
 í
 HangTruyenOnline1eu.kanade.tachiyomi.extension.vi.hangtruyenonlineÖ
 lhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-vi.hangtruyenonline-v1.6.1.apkwhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/hangtruyenonline/res/mipmap-xxxhdpi/ic_launcher.pngªlhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-vi.hangtruyenonline-v1.6.1.jar"1.6(‘¼21.6.18B;ÀËŠÿ¿¬ƒò$HangTruyenOnlinevi"https://hangtruyen.online
-µ
-Hanime1(eu.kanade.tachiyomi.extension.zh.hanime1»
-chttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.hanime1-v1.6.1.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/hanime1/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.hanime1-v1.6.1.jar"1.6(‘¼21.6.18B0®Øæ¾§Š Í'
+±
+Hanime1(eu.kanade.tachiyomi.extension.zh.hanime1·
+ahttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-zh.hanime1-v1.6.2.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/hanime1/res/mipmap-xxxhdpi/ic_launcher.pngªahttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-zh.hanime1-v1.6.2.jar"1.6(’¼21.6.28B0®Øæ¾§Š Í'
 Hanime1.mezh"https://hanimeone.me
 ½
 HANMAN18)eu.kanade.tachiyomi.extension.zh.hanman18Ã
@@ -1973,9 +1975,9 @@ HentaiLoopall"https://hentailoop.com
 HentaiMode+eu.kanade.tachiyomi.extension.es.hentaimodeÄ
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.hentaimode-v1.6.1.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/hentaimode/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.hentaimode-v1.6.1.jar"1.6(‘¼21.6.18B2Ú½¦°¾ïÎ¤H
 HentaiModees"https://hentaimode.com
-Ğ
-HentaiNexus,eu.kanade.tachiyomi.extension.en.hentainexusÉ
-hhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.hentainexus-v1.6.22.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/hentainexus/res/mipmap-xxxhdpi/ic_launcher.pngªhhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.hentainexus-v1.6.22.jar"1.6(¦¼21.6.228B4ªŠ£÷÷ş‘kHentaiNexusen"https://hentainexus.com
+Ì
+HentaiNexus,eu.kanade.tachiyomi.extension.en.hentainexusÅ
+fhttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-en.hentainexus-v1.6.23.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/hentainexus/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-en.hentainexus-v1.6.23.jar"1.6(§¼21.6.238B4ªŠ£÷÷ş‘kHentaiNexusen"https://hentainexus.com
 Ä
 	HentaiPaw+eu.kanade.tachiyomi.extension.all.hentaipawÄ
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.hentaipaw-v1.6.1.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/hentaipaw/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.hentaipaw-v1.6.1.jar"1.6(‘¼21.6.18B1–“Å½ÿ‡İ’	HentaiPawall"https://hentaipaw.com
@@ -2210,9 +2212,9 @@ fhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-i
 ´
 Ikmmh&eu.kanade.tachiyomi.extension.zh.ikmmhµ
 ahttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.ikmmh-v1.6.4.apklhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/ikmmh/res/mipmap-xxxhdpi/ic_launcher.pngªahttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-zh.ikmmh-v1.6.4.jar"1.6(”¼21.6.48B9¾œ›òÒò	çˆ±çœ‹æ¼«zh"https://ymcdnyfqdapp.ikmmh.com
-¿
-	Ikuhentai*eu.kanade.tachiyomi.extension.es.ikuhentaiÁ
-ehttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.ikuhentai-v1.6.2.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/ikuhentai/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.ikuhentai-v1.6.2.jar"1.6(’¼21.6.28B0˜½ş¸äÛi	Ikuhentaies"https://ikuhentai.net
+»
+	Ikuhentai*eu.kanade.tachiyomi.extension.es.ikuhentai½
+chttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-es.ikuhentai-v1.6.3.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/ikuhentai/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-es.ikuhentai-v1.6.3.jar"1.6(“¼21.6.38B0˜½ş¸äÛi	Ikuhentaies"https://ikuhentai.net
 Æ
 
 ILikeComix+eu.kanade.tachiyomi.extension.en.ilikecomixÄ
@@ -2502,6 +2504,9 @@ ehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-j
 Ï
 Kissmanga.in,eu.kanade.tachiyomi.extension.en.kissmangainÉ
 hhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.kissmangain-v1.6.69.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kissmangain/res/mipmap-xxxhdpi/ic_launcher.pngªhhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.kissmangain-v1.6.69.jar"1.6(Õ¼21.6.698B2¡ïê ²Ú˜+Kissmanga.inen"https://kissmanga.in
+¦
+KissRaw&eu.kanade.tachiyomi.extension.ja.rawxz²
+_https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-ja.rawxz-v1.6.6.apkmhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/miuraw/res/mipmap-xxxhdpi/ic_launcher.pngª_https://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-ja.rawxz-v1.6.6.jar"1.6(–¼21.6.68B,ÒÉ—ßâ…‚«nKissRawja"https://kissraw.com
 Ò
 Kitsune Dawn,eu.kanade.tachiyomi.extension.en.kitsunedawnÉ
 hhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.kitsunedawn-v1.6.33.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kitsunedawn/res/mipmap-xxxhdpi/ic_launcher.pngªhhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.kitsunedawn-v1.6.33.jar"1.6(±¼21.6.338B5îÿ¹îşëƒ´kKitsune Dawnen"https://kitsunedawn.com
@@ -2529,9 +2534,9 @@ ahttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-j
 Â
 	Kmansin09*eu.kanade.tachiyomi.extension.ja.kmansin09Ã
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.kmansin09-v1.6.65.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/kmansin09/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.kmansin09-v1.6.65.jar"1.6(Ñ¼21.6.658B0Õ¥»ì§‰·“8	Kmansin09ja"https://kmansin09.top
-Ü
-Koakuma(eu.kanade.tachiyomi.extension.all.koharu¼
-chttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.koharu-v1.6.6.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/koakuma/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.koharu-v1.6.6.jar"1.6(–¼21.6.68BVËĞĞé”Òµ‚.Koakumaall"https://koakuma.moe*https://koakuma.moe*https://koakuma.si
+Ø
+Koakuma(eu.kanade.tachiyomi.extension.all.koharu¸
+ahttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.koharu-v1.6.7.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/koakuma/res/mipmap-xxxhdpi/ic_launcher.pngªahttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.koharu-v1.6.7.jar"1.6(—¼21.6.78BVËĞĞé”Òµ‚.Koakumaall"https://koakuma.moe*https://koakuma.moe*https://koakuma.si
 ·
 Kodansha)eu.kanade.tachiyomi.extension.en.kodansha¾
 dhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.kodansha-v1.6.3.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kodansha/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.kodansha-v1.6.3.jar"1.6(“¼21.6.38B-°ãü³á”{Kodanshaen"https://kodansha.us
@@ -2583,9 +2588,9 @@ fhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-i
 KomikIndo.co,eu.kanade.tachiyomi.extension.id.komikindoco¾
 ”https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-0/eu.kanade.tachiyomi.extension.id.komikindoco--v1.4.38--c38.apkŒhttps://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-0/eu.kanade.tachiyomi.extension.id.komikindoco--icon.pngª”https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-0/eu.kanade.tachiyomi.extension.id.komikindoco--v1.4.38--c38.jar"1.4(&21.4.388B2Ú£³ª¹†ù˜
 KomikIndo.coid"https://komiksin.net
-Ê
-KomikIndoID,eu.kanade.tachiyomi.extension.id.komikindoidÇ
-ghttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.komikindoid-v1.6.4.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/komikindoid/res/mipmap-xxxhdpi/ic_launcher.pngªghttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.komikindoid-v1.6.4.jar"1.6(”¼21.6.48B1‘’ÓÚŠ²İJKomikIndoIDid"https://komikindo.ch
+Æ
+KomikIndoID,eu.kanade.tachiyomi.extension.id.komikindoidÃ
+ehttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.komikindoid-v1.6.5.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/komikindoid/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.komikindoid-v1.6.5.jar"1.6(•¼21.6.58B1‘’ÓÚŠ²İJKomikIndoIDid"https://komikindo.sh
 ±
 Komikmu(eu.kanade.tachiyomi.extension.id.komikmu»
 chttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.komikmu-v1.6.2.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/komikmu/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.komikmu-v1.6.2.jar"1.6(’¼21.6.28B,Çòî´®Š…×)Komikmuid"https://komikmu.top
@@ -2680,6 +2685,9 @@ KuroMangaspt-BR"https://kuromangas.com
 Ä
 	Kusowanka+eu.kanade.tachiyomi.extension.all.kusowankaÄ
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.kusowanka-v1.6.1.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/kusowanka/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.kusowanka-v1.6.1.jar"1.6(‘¼21.6.18B1¼§¥Ÿ¿§—	Kusowankaall"https://kusowanka.com
+ñ
+Kutoon)eu.kanade.tachiyomi.extension.zh.favcomic¸
+bhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.favcomic-v1.6.6.apkmhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/kutoon/res/mipmap-xxxhdpi/ic_launcher.pngªbhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-zh.favcomic-v1.6.6.jar"1.6(–¼21.6.68B4ĞÜíóıÿ«Òqå’•å’šæ¼«ç”»zh"https://www.kutoon.comB9×Ğ¬àô‡â5å’•å’šæ¼«ç•«zh-Hant"https://www.kutoon.com
 Ñ
 L'orange Team,eu.kanade.tachiyomi.extension.vi.lorangeteamÇ
 ghttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-vi.lorangeteam-v1.6.1.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/vi/lorangeteam/res/mipmap-xxxhdpi/ic_launcher.pngªghttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-vi.lorangeteam-v1.6.1.jar"1.6(‘¼21.6.18B6Û‚¹Ñé·ühL'orange Teamvi"https://lorangeteam.art
@@ -2894,9 +2902,9 @@ Luna Scanstr"https://tuhafscans.com
 Luna Toons*eu.kanade.tachiyomi.extension.en.lunatoonsÃ
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.lunatoons-v1.6.34.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/lunatoons/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.lunatoons-v1.6.34.jar"1.6(²¼21.6.348B1‡ñÈ„É¾ñÑ>
 Luna Toonsen"https://lunatoons.net
-Û
-Lunar Manga,eu.kanade.tachiyomi.extension.all.lunaranimeÉ
-hhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.lunaranime-v1.6.16.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/lunaranime/res/mipmap-xxxhdpi/ic_launcher.pngªhhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.lunaranime-v1.6.16.jar"1.6( ¼21.6.168B/ÿ÷şŒÀÖåÖPLunar Mangaall"https://lunarx.czB.ê®ú¦‚¤¬ÚeLunar Mangaen"https://lunarx.czB.½„ÿ¿ÖôépLunar Mangaid"https://lunarx.czB.œ‡Ê ¤±Ä'Lunar Mangaja"https://lunarx.cz
+×
+Lunar Manga,eu.kanade.tachiyomi.extension.all.lunaranimeÅ
+fhttps://github.com/keiyoushi/extensions/releases/download/9548b55/tachiyomi-all.lunaranime-v1.6.17.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/lunaranime/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/9548b55/tachiyomi-all.lunaranime-v1.6.17.jar"1.6(¡¼21.6.178B/ÿ÷şŒÀÖåÖPLunar Mangaall"https://lunarx.czB.ê®ú¦‚¤¬ÚeLunar Mangaen"https://lunarx.czB.½„ÿ¿ÖôépLunar Mangaid"https://lunarx.czB.œ‡Ê ¤±Ä'Lunar Mangaja"https://lunarx.cz
 Ì
 
 LuotTruyen+eu.kanade.tachiyomi.extension.vi.luottruyenÆ
@@ -2910,7 +2918,7 @@ ehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-i
 fhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.randomscan-v1.6.4.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/randomscan/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.randomscan-v1.6.4.jar"1.6(”¼21.6.48B3€ï‰‰ã£¿°	Lura Toonpt-BR"https://luratoons.net
 Ÿ
 Luscious*eu.kanade.tachiyomi.extension.all.luscious½
-chttps://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-all.luscious-v1.6.8.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/luscious/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/70994f7/tachiyomi-all.luscious-v1.6.8.jar"1.6(˜¼21.6.88Bj±‰Ï¹æ¿¨À&Lusciousen"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjˆ“àúØëÜøLusciousja"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjÛ¥Âœ’ÔÅ;Lusciouses"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBj›ƒê¥Ù¯éLusciousit"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjÁÑê—û¢ûGLusciousde"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjî¦ìİß¶ŒLusciousfr"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjÈ’Ñµäæ•HLusciouszh"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBj‰¿äğëÏÖLusciousko"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBmò¼¡„ÍƒÃ™Lusciousother"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjŸÌş¥ëƒİÏ$Lusciousth"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBkè™íÛıß›™@Lusciousall"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBm¹¹°âŸ†¬îPLusciouspt-BR"https://www.luscious.net*https://www.luscious.net*https://members.luscious.net
+chttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.luscious-v1.6.9.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/luscious/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.luscious-v1.6.9.jar"1.6(™¼21.6.98Bj±‰Ï¹æ¿¨À&Lusciousen"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjˆ“àúØëÜøLusciousja"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjÛ¥Âœ’ÔÅ;Lusciouses"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBj›ƒê¥Ù¯éLusciousit"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjÁÑê—û¢ûGLusciousde"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjî¦ìİß¶ŒLusciousfr"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjÈ’Ñµäæ•HLusciouszh"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBj‰¿äğëÏÖLusciousko"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBmò¼¡„ÍƒÃ™Lusciousother"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBjŸÌş¥ëƒİÏ$Lusciousth"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBkè™íÛıß›™@Lusciousall"https://www.luscious.net*https://www.luscious.net*https://members.luscious.netBm¹¹°âŸ†¬îPLusciouspt-BR"https://www.luscious.net*https://www.luscious.net*https://members.luscious.net
 ·
 LustToon)eu.kanade.tachiyomi.extension.en.lusttoon¾
 dhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.lusttoon-v1.6.4.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/lusttoon/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.lusttoon-v1.6.4.jar"1.6(”¼21.6.48B-éÏí›çèïíKLustToonen"https://lustoon.com
@@ -4186,9 +4194,9 @@ khttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-e
 Û
 Monopoly Scan-eu.kanade.tachiyomi.extension.es.monopolyscanÌ
 ihttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.monopolyscan-v1.6.65.apkshttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/monopolyscan/res/mipmap-xxxhdpi/ic_launcher.pngªihttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.monopolyscan-v1.6.65.jar"1.6(Ñ¼21.6.658B9®ûñ‹ú «­QMonopoly Scanes"https://monopolymanhua.com
-É
-	Monte Tai)eu.kanade.tachiyomi.extension.pt.montetaiÀ
-ehttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.montetai-v1.6.70.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/montetai/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.montetai-v1.6.70.jar"1.6(Ö¼21.6.708B;ãâ×ƒéĞŒ‰g	Monte Taipt-BR"https://montetaiscanlator.xyz
+Å
+	Monte Tai)eu.kanade.tachiyomi.extension.pt.montetai¼
+chttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-pt.montetai-v1.6.71.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/montetai/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-pt.montetai-v1.6.71.jar"1.6(×¼21.6.718B;ãâ×ƒéĞŒ‰g	Monte Taipt-BR"https://montetaiscanlator.xyz
 ¯
 Moodtoon)eu.kanade.tachiyomi.extension.th.moodtoonµ
 ‘https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-2/eu.kanade.tachiyomi.extension.th.moodtoon--v1.4.33--c33.apk‰https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-2/eu.kanade.tachiyomi.extension.th.moodtoon--icon.pngª‘https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-2/eu.kanade.tachiyomi.extension.th.moodtoon--v1.4.33--c33.jar"1.4(!21.4.338B/•šÓÓÆ‹üåvMoodtoonth"https://moon-toon.com
@@ -4243,9 +4251,9 @@ dhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-i
 â
 MyReadingComic/eu.kanade.tachiyomi.extension.en.myreadingcomicĞ
 jhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.myreadingcomic-v1.6.1.apkuhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/myreadingcomic/res/mipmap-xxxhdpi/ic_launcher.pngªjhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.myreadingcomic-v1.6.1.jar"1.6(‘¼21.6.18B:§ëÍÌ…‹äMyReadingComicen"https://myreadingcomic.com
-Æ	
-MyReadingManga0eu.kanade.tachiyomi.extension.all.myreadingmangaÓ
-khttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.myreadingmanga-v1.6.2.apkvhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/myreadingmanga/res/mipmap-xxxhdpi/ic_launcher.pngªkhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.myreadingmanga-v1.6.2.jar"1.6(’¼21.6.28B;Î®ë†Œ£¬ÀCMyReadingMangaar"https://myreadingmanga.infoB;å±¹ı™øûÚzMyReadingMangaid"https://myreadingmanga.infoB;¦ÿ³ë´š“ŞsMyReadingMangazh"https://myreadingmanga.infoB;İÁá›üØ×WMyReadingMangaen"https://myreadingmanga.infoB;úÇçï“Ô¥÷MyReadingMangade"https://myreadingmanga.infoB;íåÀ“ıŞÇå.MyReadingMangait"https://myreadingmanga.infoB;³Ø¨º›ôØiMyReadingMangaja"https://myreadingmanga.infoB;ªÉİªîÿÒásMyReadingMangako"https://myreadingmanga.infoB>ô„•†ëÕ ÀbMyReadingMangapt-BR"https://myreadingmanga.infoB;ó¤ÙüıƒÕ¼:MyReadingMangaru"https://myreadingmanga.infoB;Çç­¦ĞŒ–1MyReadingMangaes"https://myreadingmanga.infoB;ĞŸ„İ»‹£¤MyReadingMangatr"https://myreadingmanga.infoB;şØ™²Íò‡§9MyReadingMangavi"https://myreadingmanga.info
+Â	
+MyReadingManga0eu.kanade.tachiyomi.extension.all.myreadingmangaÏ
+ihttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-all.myreadingmanga-v1.6.3.apkvhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/myreadingmanga/res/mipmap-xxxhdpi/ic_launcher.pngªihttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-all.myreadingmanga-v1.6.3.jar"1.6(“¼21.6.38B;Î®ë†Œ£¬ÀCMyReadingMangaar"https://myreadingmanga.infoB;å±¹ı™øûÚzMyReadingMangaid"https://myreadingmanga.infoB;¦ÿ³ë´š“ŞsMyReadingMangazh"https://myreadingmanga.infoB;İÁá›üØ×WMyReadingMangaen"https://myreadingmanga.infoB;úÇçï“Ô¥÷MyReadingMangade"https://myreadingmanga.infoB;íåÀ“ıŞÇå.MyReadingMangait"https://myreadingmanga.infoB;³Ø¨º›ôØiMyReadingMangaja"https://myreadingmanga.infoB;ªÉİªîÿÒásMyReadingMangako"https://myreadingmanga.infoB>ô„•†ëÕ ÀbMyReadingMangapt-BR"https://myreadingmanga.infoB;ó¤ÙüıƒÕ¼:MyReadingMangaru"https://myreadingmanga.infoB;Çç­¦ĞŒ–1MyReadingMangaes"https://myreadingmanga.infoB;ĞŸ„İ»‹£¤MyReadingMangatr"https://myreadingmanga.infoB;şØ™²Íò‡§9MyReadingMangavi"https://myreadingmanga.info
 Á
 
 Myth Toons*eu.kanade.tachiyomi.extension.en.mythtoonsÁ
@@ -4601,6 +4609,9 @@ lhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-f
 ø
 Only Yuri Scan Trad1eu.kanade.tachiyomi.extension.fr.onlyyuriscantradÖ
 lhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-fr.onlyyuriscantrad-v1.6.2.apkwhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/onlyyuriscantrad/res/mipmap-xxxhdpi/ic_launcher.pngªlhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-fr.onlyyuriscantrad-v1.6.2.jar"1.6(’¼21.6.28BCªĞëõÂ˜¬¢<Only Yuri Scan Tradfr"https://only-yuri-scan-trad.fr
+¹
+	OnlyHaven+eu.kanade.tachiyomi.extension.all.onlyhavenÀ
+dhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.onlyhaven-v1.6.0.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/onlyhaven/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.onlyhaven-v1.6.0.jar"1.6(¼21.6.08B*¨ıÔÍ´ıò	OnlyHavenall"https://cum.st
 µ
 Onma%eu.kanade.tachiyomi.extension.ar.onma²
 `https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-ar.onma-v1.6.3.apkkhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/onma/res/mipmap-xxxhdpi/ic_launcher.pngª`https://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-ar.onma-v1.6.3.jar"1.6(“¼21.6.38B?øì¢ÚêâûÓÙ…Ø§Ù†Ø¬Ø§ Ø§ÙˆÙ† Ù„Ø§ÙŠÙ†ar"https://www.onma.me
@@ -4883,9 +4894,9 @@ QuaDaoCutevi"https://qadcuteo.cc
 û
 Quadrinhos de Sexo1eu.kanade.tachiyomi.extension.pt.quadrinhosdesexoÖ
 lhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.quadrinhosdesexo-v1.6.0.apkwhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/quadrinhosdesexo/res/mipmap-xxxhdpi/ic_launcher.pngªlhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.quadrinhosdesexo-v1.6.0.jar"1.6(¼21.6.08BGØ‰¢œ¯íåµ2Quadrinhos de Sexopt-BR" https://www.quadrinhosdesexo.com
-‹
-Questionable Content4eu.kanade.tachiyomi.extension.en.questionablecontentß
-ohttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.questionablecontent-v1.6.2.apkzhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/questionablecontent/res/mipmap-xxxhdpi/ic_launcher.pngªohttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.questionablecontent-v1.6.2.jar"1.6(’¼21.6.28BI¡Ûˆ½Ş÷à›MQuestionable Contenten"#https://www.questionablecontent.net
+‡
+Questionable Content4eu.kanade.tachiyomi.extension.en.questionablecontentÛ
+mhttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-en.questionablecontent-v1.6.3.apkzhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/questionablecontent/res/mipmap-xxxhdpi/ic_launcher.pngªmhttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-en.questionablecontent-v1.6.3.jar"1.6(“¼21.6.38BI¡Ûˆ½Ş÷à›MQuestionable Contenten"#https://www.questionablecontent.net
 ²
 Rackus(eu.kanade.tachiyomi.extension.en.pmscansº
 chttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.pmscans-v1.6.9.apkmhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/rackus/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.pmscans-v1.6.9.jar"1.6(™¼21.6.98B/ş«÷ÔĞ» ÓRackusen"https://rackusreads.com
@@ -4962,9 +4973,6 @@ dhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-j
 °
 RawLazy(eu.kanade.tachiyomi.extension.ja.rawlazy»
 chttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.rawlazy-v1.6.0.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawlazy/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.rawlazy-v1.6.0.jar"1.6(¼21.6.08B+‰ÿäÃ¶Ç	RawLazyja"https://rawlazy.io
-­
-RawNaver&eu.kanade.tachiyomi.extension.ja.rawxz¶
-ahttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.rawxz-v1.6.5.apkmhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/miuraw/res/mipmap-xxxhdpi/ic_launcher.pngªahttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.rawxz-v1.6.5.jar"1.6(•¼21.6.58B.ÒÉ—ßâ…‚«nRawNaverja"https://rawnaver.com
 ¿
 	RawSakura*eu.kanade.tachiyomi.extension.ja.rawsakuraÁ
 ehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.rawsakura-v1.6.2.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawsakura/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.rawsakura-v1.6.2.jar"1.6(’¼21.6.28B0®¡ü×ÑÆİ…+	RawSakuraja"https://rawsakura.org
@@ -5186,9 +5194,9 @@ Rolia Scanen"https://roliascan.com
 ó
 Rose Squad Scans/eu.kanade.tachiyomi.extension.en.rosesquadscansÒ
 khttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.rosesquadscans-v1.6.66.apkuhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/rosesquadscans/res/mipmap-xxxhdpi/ic_launcher.pngªkhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.rosesquadscans-v1.6.66.jar"1.6(Ò¼21.6.668BFŒ½¸ŠŞ›ÿKRose Squad Scansen"$https://rosesquadscans.aishiteru.org
-º
-Roseveil)eu.kanade.tachiyomi.extension.id.roseveil¾
-dhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.roseveil-v1.6.7.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/roseveil/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.roseveil-v1.6.7.jar"1.6(—¼21.6.78B0Á¨¼–¸¨½øIRoseveilid"https://roseveil.my.id
+¶
+Roseveil)eu.kanade.tachiyomi.extension.id.roseveilº
+bhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.roseveil-v1.6.8.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/roseveil/res/mipmap-xxxhdpi/ic_launcher.pngªbhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.roseveil-v1.6.8.jar"1.6(˜¼21.6.88B0Á¨¼–¸¨½øIRoseveilid"https://roseveil.my.id
 ¿
 	Rosyscans*eu.kanade.tachiyomi.extension.id.rosyscansÁ
 ehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.rosyscans-v1.6.2.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/rosyscans/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.rosyscans-v1.6.2.jar"1.6(’¼21.6.28B0Ä—Á¼ş€ôù~	Rosyscansid"https://rosyscans.com
@@ -5505,10 +5513,10 @@ hhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-f
 ±
 SoraRaw(eu.kanade.tachiyomi.extension.ja.soraraw»
 chttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.soraraw-v1.6.3.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/soraraw/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-ja.soraraw-v1.6.3.jar"1.6(“¼21.6.38B,®˜ìÇñ†¸úuSoraRawja"https://soraraw.com
-Ç
+Ã
 
-Soul Scans*eu.kanade.tachiyomi.extension.id.soulscansÃ
-fhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.soulscans-v1.6.10.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/soulscans/res/mipmap-xxxhdpi/ic_launcher.pngªfhttps://github.com/keiyoushi/extensions/releases/download/820900c-2/tachiyomi-id.soulscans-v1.6.10.jar"1.6(š¼21.6.108B4ÿó¥Ëåëïo
+Soul Scans*eu.kanade.tachiyomi.extension.id.soulscans¿
+dhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.soulscans-v1.6.11.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/soulscans/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-id.soulscans-v1.6.11.jar"1.6(›¼21.6.118B4ÿó¥Ëåëïo
 Soul Scansid"https://s2.soulscans.fit
 É
 Speed Manga+eu.kanade.tachiyomi.extension.th.speedmangaÄ
@@ -5652,7 +5660,7 @@ chttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-p
 dhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.tapastic-v1.6.6.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/tapastic/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.tapastic-v1.6.6.jar"1.6(–¼21.6.68B'µ¼Í£ÕÓ›‹MTapasen"https://tapas.io
 ¸
 	Tappytoon+eu.kanade.tachiyomi.extension.all.tappytoonÀ
-dhttps://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-all.tappytoon-v1.6.5.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/tappytoon/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/822e950/tachiyomi-all.tappytoon-v1.6.5.jar"1.6(•¼21.6.58B7™•ˆà«åéa	Tappytoonen"https://www.tappytoon.com/enB7µÊô¥ÅÙ«s	Tappytoonfr"https://www.tappytoon.com/frB7¶ÒµÅ±íx	Tappytoonde"https://www.tappytoon.com/de
+dhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.tappytoon-v1.6.6.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/tappytoon/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.tappytoon-v1.6.6.jar"1.6(–¼21.6.68B7™•ˆà«åéa	Tappytoonen"https://www.tappytoon.com/enB7µÊô¥ÅÙ«s	Tappytoonfr"https://www.tappytoon.com/frB7¶ÒµÅ±íx	Tappytoonde"https://www.tappytoon.com/de
 Ï
 Tarot Scans+eu.kanade.tachiyomi.extension.tr.tarotscansÆ
 ghttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-tr.tarotscans-v1.6.66.apkqhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/tarotscans/res/mipmap-xxxhdpi/ic_launcher.pngªghttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-tr.tarotscans-v1.6.66.jar"1.6(Ò¼21.6.668B7¨èšé§šŞãoTarot Scanstr"https://www.tarotscans.com
@@ -5770,9 +5778,9 @@ jhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-p
 ¸
 Tinyview)eu.kanade.tachiyomi.extension.en.tinyview¾
 dhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.tinyview-v1.6.1.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/tinyview/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.tinyview-v1.6.1.jar"1.6(‘¼21.6.18B.ßÊ“ ÊñãÁ$Tinyviewen"https://tinyview.com
-
-TMOHentai (unoriginal)4eu.kanade.tachiyomi.extension.es.tmohentaiunoriginalß
-ohttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.tmohentaiunoriginal-v1.6.2.apkzhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/tmohentaiunoriginal/res/mipmap-xxxhdpi/ic_launcher.pngªohttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.tmohentaiunoriginal-v1.6.2.jar"1.6(’¼21.6.28B=¿í¿«‚¨ÜYTMOHentai (unoriginal)es"https://tmohentai.app
+ı
+TMOHentai (unoriginal)4eu.kanade.tachiyomi.extension.es.tmohentaiunoriginalÛ
+mhttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-es.tmohentaiunoriginal-v1.6.3.apkzhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/tmohentaiunoriginal/res/mipmap-xxxhdpi/ic_launcher.pngªmhttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-es.tmohentaiunoriginal-v1.6.3.jar"1.6(“¼21.6.38B=¿í¿«‚¨ÜYTMOHentai (unoriginal)es"https://tmohentai.app
 ¿
 	TmoManhwa*eu.kanade.tachiyomi.extension.es.tmomanhwaÁ
 ehttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.tmomanhwa-v1.6.1.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/tmomanhwa/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-es.tmomanhwa-v1.6.1.jar"1.6(‘¼21.6.18B0”íËçÏìîò_	TmoManhwaes"https://tmomanhwa.com
@@ -5827,9 +5835,9 @@ dhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-e
 Ò
 ToonGod (Unoriginal)*eu.kanade.tachiyomi.extension.en.toongodccÁ
 ehttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.toongodcc-v1.6.1.apkphttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/toongodcc/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.toongodcc-v1.6.1.jar"1.6(‘¼21.6.18B8‰¢äóù¨ûÚToonGod (Unoriginal)en"https://toongod.cc
-¸
-ToonGrab)eu.kanade.tachiyomi.extension.en.toongrab¾
-dhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.toongrab-v1.6.1.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/toongrab/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-1/tachiyomi-en.toongrab-v1.6.1.jar"1.6(‘¼21.6.18B.‡õ‚×ışá´ToonGraben"https://toongrab.com
+´
+ToonGrab)eu.kanade.tachiyomi.extension.en.toongrabº
+bhttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-en.toongrab-v1.6.2.apkohttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/toongrab/res/mipmap-xxxhdpi/ic_launcher.pngªbhttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-en.toongrab-v1.6.2.jar"1.6(’¼21.6.28B.‡õ‚×ışá´ToonGraben"https://toongrab.com
 ±
 ToonHey(eu.kanade.tachiyomi.extension.en.heytoon»
 chttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.heytoon-v1.6.1.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/heytoon/res/mipmap-xxxhdpi/ic_launcher.pngªchttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-en.heytoon-v1.6.1.jar"1.6(‘¼21.6.18B,ôëÑì„ßÖ‡HToonHeyen"https://toonhey.com
@@ -5976,6 +5984,9 @@ ehttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-v
 ®
 TruyenVN)eu.kanade.tachiyomi.extension.vi.truyenvnµ
 ‘https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-0/eu.kanade.tachiyomi.extension.vi.truyenvn--v1.4.69--c69.apk‰https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-0/eu.kanade.tachiyomi.extension.vi.truyenvn--icon.pngª‘https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-0/eu.kanade.tachiyomi.extension.vi.truyenvn--v1.4.69--c69.jar"1.4(E21.4.698B.ƒ•è¤¥éáõOTruyenVNvi"https://truyenvn.sbs
+Ë
+Tsuki Comics,eu.kanade.tachiyomi.extension.en.tsukicomicsÃ
+ehttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-en.tsukicomics-v1.6.0.apkrhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/tsukicomics/res/mipmap-xxxhdpi/ic_launcher.pngªehttps://github.com/keiyoushi/extensions/releases/download/d02d087/tachiyomi-en.tsukicomics-v1.6.0.jar"1.6(¼21.6.08B5ì²æƒÆøœjTsuki Comicsen"https://tsukicomics.com
 ı
 Tsundoku TraduÃ§Ãµes2eu.kanade.tachiyomi.extension.pt.tsundokutraducoesÛ
 nhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.tsundokutraducoes-v1.6.13.apkxhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/pt/tsundokutraducoes/res/mipmap-xxxhdpi/ic_launcher.pngªnhttps://github.com/keiyoushi/extensions/releases/download/820900c-3/tachiyomi-pt.tsundokutraducoes-v1.6.13.jar"1.6(¼21.6.138B@†ëñ«¶Â‚Tsundoku TraduÃ§Ãµespt-BR"https://tsundoku.com.br
@@ -6251,11 +6262,11 @@ ghttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-a
 Ù
 Xasiat Albums.eu.kanade.tachiyomi.extension.all.xasiatalbumsÍ
 ihttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.xasiatalbums-v1.6.1.apkthttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/xasiatalbums/res/mipmap-xxxhdpi/ic_launcher.pngªihttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.xasiatalbums-v1.6.1.jar"1.6(‘¼21.6.18B6ªó¨¹ğé¡àcXAsiat Albumsall"https://www.xasiat.com
-ÇI
-XCOMIC(eu.kanade.tachiyomi.extension.all.xcomic½
-dhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.xcomic-v1.6.11.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/xcomic/res/mipmap-xxxhdpi/ic_launcher.pngªdhttps://github.com/keiyoushi/extensions/releases/download/820900c-0/tachiyomi-all.xcomic-v1.6.11.jar"1.6(›¼21.6.118Bt‘Şš¢«¯‘hXCOMICall"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÙÇ½Ò»è©‹XCOMICen"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¯õ±œ¸ÄàXCOMICfr"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¨œ‰ú³®éøXCOMICes"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBw»¹œîÔÈé®YXCOMICes-419"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÜÈÇŞ„âèµvXCOMICpt"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBvş°ÔÆàß—…XCOMICpt-BR"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs‡ÅÁÏïƒ‹„rXCOMICja"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs×”ìÛ°ßÄ½_XCOMICko"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÒøªŞŠï&XCOMICzh"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBxÂä«‰…¸ÃÓiXCOMICzh-Hant"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¡İ¡Àµ¾ı`XCOMICru"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsËéò•ëİ©±.XCOMICid"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¹Îæí›ğü¿OXCOMICaf"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs”¸˜âåÀüˆMXCOMICsq"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¾ÆãØµ²ÕXCOMICar"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs—ˆÓÊİ¹•÷IXCOMICaz"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs˜çÏìÇ¼Î´hXCOMICbe"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsä®æ†ûÀ–æVXCOMICbn"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBså€ÇÉêÀÎÆXCOMICbg"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs×ç¨öööÉAXCOMICmy"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs‘´ÀÉø€äØjXCOMICkm"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsóµÈÛ¶ÀÖ±XCOMICca"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBtë™êçïŞİ\XCOMICceb"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs§ˆ„ª§¢£$XCOMIChr"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÄƒìĞ¦ı«ú9XCOMICcs"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs°ò­ƒüàëcXCOMICcv"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs„½®§µ­·„?XCOMICda"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs˜àÈÈĞÍGXCOMICnl"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¨Çñö†ßæ:XCOMICet"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÛ¸úšĞãÀ¿XCOMICeo"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÊÙ…‚»Ö³qXCOMICeu"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBtşä³¼¼“ÈKXCOMICfil"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsûÔ«ùÍÈ¯;XCOMICfi"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs†É©Ú¨³˜¾XCOMICka"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs„¢ûÓĞ‰Øé
-XCOMICde"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsçš†È Ûüœ$XCOMICel"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs†Ş÷ú¿ò¾XCOMICgu"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs‰ÑĞÍ®É…ÀXCOMIChe"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsúÚ¤‘÷ØŸİ6XCOMIChi"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÚ‰¢•·™ÅXCOMIChu"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÒóÇÙá¬¸¬xXCOMICis"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsùÕ—ôÚ¨ŒÙVXCOMICga"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBrä»â¹İÉ“FXCOMICgl"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs«¸¡ÛĞïaXCOMICit"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÃŞ°™ÑÑ«~XCOMICjv"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs±ãÙÛ‡¸™ËNXCOMICkk"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs›èáœåÀÁLXCOMICla"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¡´¯òì°ÂÁQXCOMIClv"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsò›‘ü¬Ÿ¸jXCOMIClt"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÁƒ±ÕŠÖ£dXCOMICms"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsšı¨§Œëâ’XCOMICml"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÉıïâ¸ëªzXCOMICmr"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsƒ§¢²•üÓ&XCOMICmo"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs‘º¯Š«©“š)XCOMICmn"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÒÿäºŒ°›ıjXCOMICne"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsØ”ßîÃøç¿)XCOMICno"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÒÂ£÷›ıèÚ
-XCOMICfa"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÂŠäí˜ú‘áXCOMICpl"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs‘Ø¯À«Ûæò@XCOMICro"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÌ™ôáªİÓ5XCOMICsr"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÒ¥‡®°¤™­&XCOMICsh"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÉ÷¼¸ƒÚ·³ XCOMICss"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¬÷‚§ƒÔÏXCOMICsi"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¾–Ó»êó¤Õ(XCOMICsk"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsù­ƒ£ĞÜ™ÜXCOMICsl"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsä¡·Ş¿Ë£³PXCOMICsv"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsìÙÅ“°Æñ‰MXCOMICta"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsµ€ã©‘ãô-XCOMICte"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsâ¥ÁÊùæ§ZXCOMICth"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsüéŒê¨¥©À[XCOMICtr"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsÍØÖÜƒÂÎÛXCOMICuk"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsùÅÀÆå¨ËüXCOMICur"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBs¹½ñ ÍÏâ$XCOMICuz"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsĞŠà»ÀœŞô:XCOMICvi"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBsõ±°ãÏæiXCOMICzu"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.toBv÷”†“ê–ù«XCOMICother"https://xcomic.me*https://xcomic.me*https://xcomic.net*https://comik.to*https://yona.to
+¢3
+XCOMIC(eu.kanade.tachiyomi.extension.all.xcomic¹
+bhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.xcomic-v1.6.12.apknhttps://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/xcomic/res/mipmap-xxxhdpi/ic_launcher.pngªbhttps://github.com/keiyoushi/extensions/releases/download/57de8bd/tachiyomi-all.xcomic-v1.6.12.jar"1.6(œ¼21.6.128BO‘Şš¢«¯‘hXCOMICall"https://xcomic.me*https://xcomic.me*https://comik.toBNÙÇ½Ò»è©‹XCOMICen"https://xcomic.me*https://xcomic.me*https://comik.toBN¯õ±œ¸ÄàXCOMICfr"https://xcomic.me*https://xcomic.me*https://comik.toBN¨œ‰ú³®éøXCOMICes"https://xcomic.me*https://xcomic.me*https://comik.toBR»¹œîÔÈé®YXCOMICes-419"https://xcomic.me*https://xcomic.me*https://comik.toBNÜÈÇŞ„âèµvXCOMICpt"https://xcomic.me*https://xcomic.me*https://comik.toBQş°ÔÆàß—…XCOMICpt-BR"https://xcomic.me*https://xcomic.me*https://comik.toBN‡ÅÁÏïƒ‹„rXCOMICja"https://xcomic.me*https://xcomic.me*https://comik.toBN×”ìÛ°ßÄ½_XCOMICko"https://xcomic.me*https://xcomic.me*https://comik.toBNÒøªŞŠï&XCOMICzh"https://xcomic.me*https://xcomic.me*https://comik.toBSÂä«‰…¸ÃÓiXCOMICzh-Hant"https://xcomic.me*https://xcomic.me*https://comik.toBN¡İ¡Àµ¾ı`XCOMICru"https://xcomic.me*https://xcomic.me*https://comik.toBNËéò•ëİ©±.XCOMICid"https://xcomic.me*https://xcomic.me*https://comik.toBN¹Îæí›ğü¿OXCOMICaf"https://xcomic.me*https://xcomic.me*https://comik.toBN”¸˜âåÀüˆMXCOMICsq"https://xcomic.me*https://xcomic.me*https://comik.toBN¾ÆãØµ²ÕXCOMICar"https://xcomic.me*https://xcomic.me*https://comik.toBN—ˆÓÊİ¹•÷IXCOMICaz"https://xcomic.me*https://xcomic.me*https://comik.toBN˜çÏìÇ¼Î´hXCOMICbe"https://xcomic.me*https://xcomic.me*https://comik.toBNä®æ†ûÀ–æVXCOMICbn"https://xcomic.me*https://xcomic.me*https://comik.toBNå€ÇÉêÀÎÆXCOMICbg"https://xcomic.me*https://xcomic.me*https://comik.toBN×ç¨öööÉAXCOMICmy"https://xcomic.me*https://xcomic.me*https://comik.toBN‘´ÀÉø€äØjXCOMICkm"https://xcomic.me*https://xcomic.me*https://comik.toBNóµÈÛ¶ÀÖ±XCOMICca"https://xcomic.me*https://xcomic.me*https://comik.toBOë™êçïŞİ\XCOMICceb"https://xcomic.me*https://xcomic.me*https://comik.toBN§ˆ„ª§¢£$XCOMIChr"https://xcomic.me*https://xcomic.me*https://comik.toBNÄƒìĞ¦ı«ú9XCOMICcs"https://xcomic.me*https://xcomic.me*https://comik.toBN°ò­ƒüàëcXCOMICcv"https://xcomic.me*https://xcomic.me*https://comik.toBN„½®§µ­·„?XCOMICda"https://xcomic.me*https://xcomic.me*https://comik.toBN˜àÈÈĞÍGXCOMICnl"https://xcomic.me*https://xcomic.me*https://comik.toBN¨Çñö†ßæ:XCOMICet"https://xcomic.me*https://xcomic.me*https://comik.toBNÛ¸úšĞãÀ¿XCOMICeo"https://xcomic.me*https://xcomic.me*https://comik.toBNÊÙ…‚»Ö³qXCOMICeu"https://xcomic.me*https://xcomic.me*https://comik.toBOşä³¼¼“ÈKXCOMICfil"https://xcomic.me*https://xcomic.me*https://comik.toBNûÔ«ùÍÈ¯;XCOMICfi"https://xcomic.me*https://xcomic.me*https://comik.toBN†É©Ú¨³˜¾XCOMICka"https://xcomic.me*https://xcomic.me*https://comik.toBN„¢ûÓĞ‰Øé
+XCOMICde"https://xcomic.me*https://xcomic.me*https://comik.toBNçš†È Ûüœ$XCOMICel"https://xcomic.me*https://xcomic.me*https://comik.toBN†Ş÷ú¿ò¾XCOMICgu"https://xcomic.me*https://xcomic.me*https://comik.toBN‰ÑĞÍ®É…ÀXCOMIChe"https://xcomic.me*https://xcomic.me*https://comik.toBNúÚ¤‘÷ØŸİ6XCOMIChi"https://xcomic.me*https://xcomic.me*https://comik.toBNÚ‰¢•·™ÅXCOMIChu"https://xcomic.me*https://xcomic.me*https://comik.toBNÒóÇÙá¬¸¬xXCOMICis"https://xcomic.me*https://xcomic.me*https://comik.toBNùÕ—ôÚ¨ŒÙVXCOMICga"https://xcomic.me*https://xcomic.me*https://comik.toBMä»â¹İÉ“FXCOMICgl"https://xcomic.me*https://xcomic.me*https://comik.toBN«¸¡ÛĞïaXCOMICit"https://xcomic.me*https://xcomic.me*https://comik.toBNÃŞ°™ÑÑ«~XCOMICjv"https://xcomic.me*https://xcomic.me*https://comik.toBN±ãÙÛ‡¸™ËNXCOMICkk"https://xcomic.me*https://xcomic.me*https://comik.toBN›èáœåÀÁLXCOMICla"https://xcomic.me*https://xcomic.me*https://comik.toBN¡´¯òì°ÂÁQXCOMIClv"https://xcomic.me*https://xcomic.me*https://comik.toBNò›‘ü¬Ÿ¸jXCOMIClt"https://xcomic.me*https://xcomic.me*https://comik.toBNÁƒ±ÕŠÖ£dXCOMICms"https://xcomic.me*https://xcomic.me*https://comik.toBNšı¨§Œëâ’XCOMICml"https://xcomic.me*https://xcomic.me*https://comik.toBNÉıïâ¸ëªzXCOMICmr"https://xcomic.me*https://xcomic.me*https://comik.toBNƒ§¢²•üÓ&XCOMICmo"https://xcomic.me*https://xcomic.me*https://comik.toBN‘º¯Š«©“š)XCOMICmn"https://xcomic.me*https://xcomic.me*https://comik.toBNÒÿäºŒ°›ıjXCOMICne"https://xcomic.me*https://xcomic.me*https://comik.toBNØ”ßîÃøç¿)XCOMICno"https://xcomic.me*https://xcomic.me*https://comik.toBNÒÂ£÷›ıèÚ
+XCOMICfa"https://xcomic.me*https://xcomic.me*https://comik.toBNÂŠäí˜ú‘áXCOMICpl"https://xcomic.me*https://xcomic.me*https://comik.toBN‘Ø¯À«Ûæò@XCOMICro"https://xcomic.me*https://xcomic.me*https://comik.toBNÌ™ôáªİÓ5XCOMICsr"https://xcomic.me*https://xcomic.me*https://comik.toBNÒ¥‡®°¤™­&XCOMICsh"https://xcomic.me*https://xcomic.me*https://comik.toBNÉ÷¼¸ƒÚ·³ XCOMICss"https://xcomic.me*https://xcomic.me*https://comik.toBN¬÷‚§ƒÔÏXCOMICsi"https://xcomic.me*https://xcomic.me*https://comik.toBN¾–Ó»êó¤Õ(XCOMICsk"https://xcomic.me*https://xcomic.me*https://comik.toBNù­ƒ£ĞÜ™ÜXCOMICsl"https://xcomic.me*https://xcomic.me*https://comik.toBNä¡·Ş¿Ë£³PXCOMICsv"https://xcomic.me*https://xcomic.me*https://comik.toBNìÙÅ“°Æñ‰MXCOMICta"https://xcomic.me*https://xcomic.me*https://comik.toBNµ€ã©‘ãô-XCOMICte"https://xcomic.me*https://xcomic.me*https://comik.toBNâ¥ÁÊùæ§ZXCOMICth"https://xcomic.me*https://xcomic.me*https://comik.toBNüéŒê¨¥©À[XCOMICtr"https://xcomic.me*https://xcomic.me*https://comik.toBNÍØÖÜƒÂÎÛXCOMICuk"https://xcomic.me*https://xcomic.me*https://comik.toBNùÅÀÆå¨ËüXCOMICur"https://xcomic.me*https://xcomic.me*https://comik.toBN¹½ñ ÍÏâ$XCOMICuz"https://xcomic.me*https://xcomic.me*https://comik.toBNĞŠà»ÀœŞô:XCOMICvi"https://xcomic.me*https://xcomic.me*https://comik.toBNõ±°ãÏæiXCOMICzu"https://xcomic.me*https://xcomic.me*https://comik.toBQ÷”†“ê–ù«XCOMICother"https://xcomic.me*https://xcomic.me*https://comik.to
 š
 XGMN&eu.kanade.tachiyomi.extension.all.xgmn¨
 Œhttps://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-1/eu.kanade.tachiyomi.extension.all.xgmn--v1.4.4--c4.apk†https://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-1/eu.kanade.tachiyomi.extension.all.xgmn--icon.pngªŒhttps://github.com/HyperionHXH/Mihon-Extensions/releases/download/extension-archive-1/eu.kanade.tachiyomi.extension.all.xgmn--v1.4.4--c4.jar"1.4(21.4.48B/ççö½Ç¨ê'æ€§æ„Ÿç¾å¥³all"http://xgmn8.vip
