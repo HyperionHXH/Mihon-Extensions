@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1934,
+    "androidPackages": 1935,
     "ported": 18,
-    "manualPortRequired": 1916,
+    "manualPortRequired": 1917,
     "trackedRules": 22
   },
   "extensions": [
@@ -889,6 +889,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.novelcool",
       "name": "NovelCool",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.nsfwalbum",
+      "name": "NSFWalbum",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -3603,6 +3609,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.en.manhuausunoriginal",
+      "name": "ManhuaUS (Unoriginal)",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.en.manhuazonghe",
       "name": "Manhua Zonghe",
       "status": "manual_port_required",
@@ -4755,12 +4767,6 @@
       "ruleIds": []
     },
     {
-      "packageName": "eu.kanade.tachiyomi.extension.en.toonz",
-      "name": "Toonz/Toonx",
-      "status": "manual_port_required",
-      "ruleIds": []
-    },
-    {
       "packageName": "eu.kanade.tachiyomi.extension.en.topmanga",
       "name": "TopManga",
       "status": "manual_port_required",
@@ -4889,12 +4895,6 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.webnovel",
       "name": "WebNovel",
-      "status": "manual_port_required",
-      "ruleIds": []
-    },
-    {
-      "packageName": "eu.kanade.tachiyomi.extension.en.webtoonclub",
-      "name": "WebtoonClub",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -7805,6 +7805,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.ja.mangaraw",
       "name": "MangaRaw",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ja.mangarawai",
+      "name": "Mangaraw.ai",
       "status": "manual_port_required",
       "ruleIds": []
     },
