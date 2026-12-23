@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1935,
+    "androidPackages": 1945,
     "ported": 18,
-    "manualPortRequired": 1917,
+    "manualPortRequired": 1927,
     "trackedRules": 22
   },
   "extensions": [
@@ -303,6 +303,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.all.gelbooru",
+      "name": "Gelbooru",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.all.globalcomix",
       "name": "GlobalComix",
       "status": "manual_port_required",
@@ -521,6 +527,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.kagane",
       "name": "Kagane",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.kaktustoon",
+      "name": "Kaktustoon",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -2817,6 +2829,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.en.iromanga",
+      "name": "Iro Manga",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.en.irovedout",
       "name": "I Roved Out",
       "status": "manual_port_required",
@@ -3905,6 +3923,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.mythtoons",
       "name": "Myth Toons",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.neonichiban",
+      "name": "Neon Ichiban",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -5512,7 +5536,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.es.lmtoonline",
-      "name": "Lmtos",
+      "name": "Nanase Project",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -6027,6 +6051,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.fr.blackarmy",
+      "name": "Black Army",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.fr.blossomscans",
       "name": "Blossom Scans",
       "status": "manual_port_required",
@@ -6508,7 +6538,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.id.blkomik",
-      "name": "BLKomik",
+      "name": "DokiBL",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -9039,6 +9069,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.pt.sakuramangas",
+      "name": "Sakura Mangás",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.pt.shiraiscans",
       "name": "Shirai Scans",
       "status": "manual_port_required",
@@ -9053,6 +9089,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.pt.spectralscan",
       "name": "Nexus Toons",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.pt.spectralx",
+      "name": "SpectralX",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -9393,6 +9435,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.ru.webofcomics",
+      "name": "WebOfComics",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.ru.yagamiproject",
       "name": "YagamiProject",
       "status": "manual_port_required",
@@ -9635,6 +9683,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.th.moodtoon",
       "name": "Moodtoon",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.th.nanomanga",
+      "name": "Nano-Manga",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -9946,7 +10000,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.tr.juratempest",
-      "name": "JuraTempest",
+      "name": "Tempest Manga",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -10451,6 +10505,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.uk.faust",
       "name": "Faust",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.uk.hentaiukr",
+      "name": "HentaiUkr",
       "status": "manual_port_required",
       "ruleIds": []
     },
