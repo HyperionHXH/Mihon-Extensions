@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 1945,
+    "androidPackages": 1980,
     "ported": 18,
-    "manualPortRequired": 1927,
+    "manualPortRequired": 1962,
     "trackedRules": 22
   },
   "extensions": [
@@ -65,6 +65,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.beauty3600000",
       "name": "3600000 Beauty",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.bomtoon",
+      "name": "Bomtoon",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -465,6 +471,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.all.hotleak",
+      "name": "Hotleak",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.all.imhentai",
       "name": "IMHentai",
       "status": "manual_port_required",
@@ -727,6 +739,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.mangapluscreators",
       "name": "MANGA Plus Creators by SHUEISHA",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.mangaplustv",
+      "name": "MANGA Plus TV (unoriginal)",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -3033,6 +3051,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.en.lezhincomics",
+      "name": "Lezhin Comics",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.en.lgbtics",
       "name": "Lgbtics",
       "status": "manual_port_required",
@@ -3987,6 +4011,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.en.novatoon",
+      "name": "Novatoon",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.en.novelcrow",
       "name": "NovelCrow",
       "status": "manual_port_required",
@@ -4181,6 +4211,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.pornhwame",
       "name": "Pornhwa.me",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.pornhwapro",
+      "name": "Pornhwa.pro",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -4739,6 +4775,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.toon18",
       "name": "Toon18",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.toondex",
+      "name": "Toondex",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -6291,6 +6333,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.fr.mugiwaranostreaming",
+      "name": "Mugiwara-no Streaming",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.fr.nebulascans",
       "name": "Nebula Scans",
       "status": "manual_port_required",
@@ -6473,6 +6521,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.fr.yureiscan",
       "name": "Yurei Scan",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.hi.indimanga",
+      "name": "IndiManga",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -7125,6 +7179,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.id.yukomik",
+      "name": "YuKomik",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.it.animegdrclub",
       "name": "Anime GDR Club",
       "status": "manual_port_required",
@@ -7265,6 +7325,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.ja.asacomi",
       "name": "Asacomi",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ja.beltoon",
+      "name": "Beltoon",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -7619,6 +7685,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.ja.jmanga",
       "name": "Jmanga",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ja.jmangaat",
+      "name": "Jmanga.at",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -8175,6 +8247,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.ja.wanpanman",
+      "name": "Wanpanman",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.ja.welovemangaone",
       "name": "Love4u",
       "status": "manual_port_required",
@@ -8183,6 +8261,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.ja.yanmaga",
       "name": "Weekly Young Magazine",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ja.yawarakaspirits",
+      "name": "Yawaraka Spirits",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -8229,6 +8313,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.ko.anytoon",
+      "name": "Anytoon",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.ko.blacktoon",
       "name": "BlackToon",
       "status": "manual_port_required",
@@ -8259,8 +8349,20 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.ko.kakaopage",
+      "name": "KakaoPage",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.ko.lezhincomics",
       "name": "Lezhin Comics",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ko.manakor",
+      "name": "Manakor",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -8285,6 +8387,18 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.ko.marumaru",
       "name": "Marumaru",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ko.mcomics",
+      "name": "Mcomics",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ko.mrblue",
+      "name": "Mr. Blue",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -8339,6 +8453,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.ko.toonkor",
       "name": "Toonkor",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.ko.toptoon",
+      "name": "Toptoon",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -9585,6 +9705,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.th.kurotoon",
+      "name": "KuroToon",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.th.lamimanga",
       "name": "Lami-Manga",
       "status": "manual_port_required",
@@ -9891,6 +10017,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.tr.astreascans",
+      "name": "AstreaScans",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.tr.asurascanstr",
       "name": "Asura Scans TR",
       "status": "manual_port_required",
@@ -9927,6 +10059,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.tr.dxdfansub",
+      "name": "DxD Fansub",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.tr.eldermanga",
       "name": "Elder Manga",
       "status": "manual_port_required",
@@ -9941,6 +10079,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.tr.faichisubs",
       "name": "FaichiSubs",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.tr.floresscans",
+      "name": "Flores Scans",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -10185,6 +10329,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.tr.merlinshoujo",
+      "name": "Merlin Shoujo",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.tr.mikrokosmosfansub",
       "name": "Mikrokosmos Fansub",
       "status": "manual_port_required",
@@ -10215,6 +10365,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.tr.nairatoon",
+      "name": "Nairatoon",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.tr.nemesisscans",
       "name": "Nemesis scans",
       "status": "manual_port_required",
@@ -10241,6 +10397,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.tr.oblivionscans",
       "name": "Oblivion Scans",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.tr.okuscans",
+      "name": "OkuScans",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -10319,6 +10481,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.tr.sacguzellik",
       "name": "Saç Güzellik",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.tr.saficizgi",
+      "name": "Safi Çizgi",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -11163,6 +11331,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.aymry",
+      "name": "Aymry",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.zh.bakamh",
       "name": "Baka Manhua",
       "status": "manual_port_required",
@@ -11261,6 +11435,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.dingmanhua",
+      "name": "DingManhua",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.zh.dm5",
       "name": "Dm5",
       "status": "manual_port_required",
@@ -11305,6 +11485,12 @@
       "ruleIds": [
         "guazimanhua"
       ]
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.guoman8",
+      "name": "Guoman8",
+      "status": "manual_port_required",
+      "ruleIds": []
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.zh.hanabimanga",
@@ -11489,6 +11675,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.manmanapp",
+      "name": "ManmanApp",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.zh.manwa",
       "name": "Manwa",
       "status": "manual_port_required",
@@ -11543,6 +11735,18 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.zh.mikagogo",
       "name": "Mikagogo",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.mkzhan",
+      "name": "Mkzhan",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.mojoin",
+      "name": "MOJOIN",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -11677,6 +11881,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.zh.xsnvshen",
       "name": "Xsnvshen",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.zh.yibenmanhua",
+      "name": "YiBenManhua",
       "status": "manual_port_required",
       "ruleIds": []
     },
