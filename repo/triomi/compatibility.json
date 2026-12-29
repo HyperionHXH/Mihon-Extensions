@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 2040,
+    "androidPackages": 2041,
     "ported": 18,
-    "manualPortRequired": 2022,
+    "manualPortRequired": 2023,
     "trackedRules": 22
   },
   "extensions": [
@@ -11651,6 +11651,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.vi.yurigarden",
       "name": "YuriGarden",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.vi.yuriland",
+      "name": "YuriLand",
       "status": "manual_port_required",
       "ruleIds": []
     },
