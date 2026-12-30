@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 2041,
+    "androidPackages": 2042,
     "ported": 18,
-    "manualPortRequired": 2023,
+    "manualPortRequired": 2024,
     "trackedRules": 22
   },
   "extensions": [
@@ -1213,6 +1213,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.all.twicomi",
       "name": "Twicomi",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.twitter",
+      "name": "X/Twitter",
       "status": "manual_port_required",
       "ruleIds": []
     },
@@ -6550,7 +6556,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.fr.rimuscans",
-      "name": "Rimu Scans",
+      "name": "Devil Scan",
       "status": "manual_port_required",
       "ruleIds": []
     },
