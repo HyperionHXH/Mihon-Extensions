@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "notice": "Explicit authored-rule mappings only; ported does not imply feature parity, live-site verification, or APK conversion.",
   "counts": {
-    "androidPackages": 2042,
+    "androidPackages": 2044,
     "ported": 18,
-    "manualPortRequired": 2024,
+    "manualPortRequired": 2026,
     "trackedRules": 22
   },
   "extensions": [
@@ -6351,6 +6351,12 @@
       "ruleIds": []
     },
     {
+      "packageName": "eu.kanade.tachiyomi.extension.fr.kioon",
+      "name": "Ki-oon",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
       "packageName": "eu.kanade.tachiyomi.extension.fr.kiwiyascans",
       "name": "Kiwiya Scans",
       "status": "manual_port_required",
@@ -8687,6 +8693,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.ko.wolfdotcom",
       "name": "Wolf.com",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.pl.boliblog",
+      "name": "Boli Blog",
       "status": "manual_port_required",
       "ruleIds": []
     },
