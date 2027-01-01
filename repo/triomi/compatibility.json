@@ -9394,7 +9394,7 @@
     },
     {
       "packageName": "eu.kanade.tachiyomi.extension.pt.remangas",
-      "name": "NoxManga",
+      "name": "WiComix",
       "status": "manual_port_required",
       "ruleIds": []
     },
