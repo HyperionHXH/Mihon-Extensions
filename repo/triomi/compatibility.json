@@ -2133,12 +2133,6 @@
       "ruleIds": []
     },
     {
-      "packageName": "eu.kanade.tachiyomi.extension.en.colorizedmangas",
-      "name": "Colorized Mangas",
-      "status": "manual_port_required",
-      "ruleIds": []
-    },
-    {
       "packageName": "eu.kanade.tachiyomi.extension.en.comicasura",
       "name": "Comic Asura",
       "status": "manual_port_required",
@@ -2555,6 +2549,12 @@
     {
       "packageName": "eu.kanade.tachiyomi.extension.en.gedecomix",
       "name": "GEDE Comix",
+      "status": "manual_port_required",
+      "ruleIds": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.getcomics",
+      "name": "GetComics",
       "status": "manual_port_required",
       "ruleIds": []
     },
